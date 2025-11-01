@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">إلغاء</string>
+    <string name="gui_done_txt">تم</string>
+    <string name="gui_ok_txt">موافق</string>
+    <string name="gui_continue_txt">استمرار</string>
+    <string name="gui_post_txt">نشر</string>
+    <string name="ts_add_account_txt">إضافة حساب</string>
+    <string name="ts_register_txt">تسجيل معلومات حسابك</string>
+    <string name="ts_services_divider_txt">الخدمات</string>
+    <string name="ts_settings_divider_txt">إعدادات</string>
+    <string name="ts_all_txt">الكل</string>
+    <string name="ts_schedule_updates_txt">وضع التحديث</string>
+    <string name="ts_select_when_to_update_txt">تحديد التحديث التلقائي أو اليدوي</string>
+    <string name="ts_set_up_services_txt">إعداد الخدمات</string>
+    <string name="ts_filter_timescape_content_txt">محتوى Timescape™‎</string>
+    <string name="ts_select_filter_txt">تحديد أي محتوى يتم عرضه</string>
+    <string name="ts_schedule_updates_popup_txt">وضع التحديث</string>
+    <string name="ts_manually_txt">يدوي</string>
+    <string name="ts_automatically_txt">تلقائي</string>
+    <string name="ts_options_refresh_txt">تحديث</string>
+    <string name="ts_update_status_txt">تحديث الحالة</string>
+    <string name="ts_update_status_title_txt">تحديث الحالة</string>
+    <string name="ts_options_settings_txt">إعدادات</string>
+    <string name="ts_empty_tile_txt">لا توجد أحداث</string>
+    <string name="ts_no_account_registered_txt">لا توجد حسابات مسجلة</string>
+    <string name="ts_register_account_txt">سجّل حسابا بخدمة شبكة اجتماعية لنشر تحديثات الحالة</string>
+    <string name="ts_empty_status_message_error_txt">أنت بحاجة لإدخال نص</string>
+    <string name="ts_enter_status_txt">أدخل حالة</string>
+    <string name="ts_welcome_txt">مرحبا</string>
+    <string name="ts_tap_tile_to_setup_txt">‏المس هذا التجانب لإعداد Timescape™‎</string>
+    <string name="ts_tile_1min_txt">منذ حوالي دقيقة</string>
+    <string name="ts_tile_1hr_txt">منذ حوالي ساعة</string>
+    <string name="ts_tile_1yr_txt">منذ أكثر من عام</string>
+    <string name="ts_tile_nminutes_ago_txt">%d دقيقة مضت</string>
+    <string name="ts_tile_nhours_ago_txt">%d ساعة مضت</string>
+    <string name="ts_tile_on_monday_txt">الإثنين</string>
+    <string name="ts_tile_on_tuesday_txt">الثلاثاء</string>
+    <string name="ts_tile_on_wednesday_txt">الأربعاء</string>
+    <string name="ts_tile_on_thursday_txt">الخميس</string>
+    <string name="ts_tile_on_friday_txt">الجمعة</string>
+    <string name="ts_tile_on_saturday_txt">السبت</string>
+    <string name="ts_tile_on_sunday_txt">الأحد</string>
+    <string name="ts_set_up_services_extension_search_title_txt">بحث عن المكون الإضافي</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">إيجاد خدمات جديدة لـ Timescape™‎</string>
+</resources>

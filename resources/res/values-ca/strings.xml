@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Cancel·la</string>
+    <string name="gui_done_txt">Fet</string>
+    <string name="gui_ok_txt">D\'acord</string>
+    <string name="gui_continue_txt">Continua</string>
+    <string name="gui_post_txt">Publica</string>
+    <string name="ts_add_account_txt">Afegeix un compte</string>
+    <string name="ts_register_txt">Registreu la informació del compte</string>
+    <string name="ts_services_divider_txt">Serveis</string>
+    <string name="ts_settings_divider_txt">Paràmetres</string>
+    <string name="ts_all_txt">Tots</string>
+    <string name="ts_schedule_updates_txt">Mode d\'actualització</string>
+    <string name="ts_select_when_to_update_txt">Seleccioneu entre actualització automàtica o manual</string>
+    <string name="ts_set_up_services_txt">Configura els serveis</string>
+    <string name="ts_filter_timescape_content_txt">Contingut Timescape™</string>
+    <string name="ts_select_filter_txt">Seleccioneu el contingut que voleu mostrar</string>
+    <string name="ts_schedule_updates_popup_txt">Mode d\'actualització</string>
+    <string name="ts_manually_txt">Manual</string>
+    <string name="ts_automatically_txt">Automàtic</string>
+    <string name="ts_options_refresh_txt">Actualitza</string>
+    <string name="ts_update_status_txt">Actualitza l\'estat</string>
+    <string name="ts_update_status_title_txt">Actualitza l\'estat</string>
+    <string name="ts_options_settings_txt">Paràmetres</string>
+    <string name="ts_empty_tile_txt">No hi ha cap esdeveniment</string>
+    <string name="ts_no_account_registered_txt">Cap compte registrat</string>
+    <string name="ts_register_account_txt">Registreu un compte al servei de xarxes socials per publicar actualitzacions d\'estat</string>
+    <string name="ts_empty_status_message_error_txt">Heu d\'escriure alguna cosa</string>
+    <string name="ts_enter_status_txt">Introduïu l\'estat</string>
+    <string name="ts_welcome_txt">Benvingut</string>
+    <string name="ts_tap_tile_to_setup_txt">Puntegeu aquest mosaic per configurar Timescape™</string>
+    <string name="ts_tile_1min_txt">Fa cosa d\'un minut</string>
+    <string name="ts_tile_1hr_txt">Fa cosa d\'una hora</string>
+    <string name="ts_tile_1yr_txt">Fa més d\'un any</string>
+    <string name="ts_tile_nminutes_ago_txt">Fa %d minuts</string>
+    <string name="ts_tile_nhours_ago_txt">Fa %d hores</string>
+    <string name="ts_tile_on_monday_txt">Dilluns</string>
+    <string name="ts_tile_on_tuesday_txt">Dimarts</string>
+    <string name="ts_tile_on_wednesday_txt">Dimecres</string>
+    <string name="ts_tile_on_thursday_txt">Dijous</string>
+    <string name="ts_tile_on_friday_txt">Divendres</string>
+    <string name="ts_tile_on_saturday_txt">Dissabte</string>
+    <string name="ts_tile_on_sunday_txt">Diumenge</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Cerca d\'extensions</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Cerca serveis nous per a Timescape™</string>
+</resources>

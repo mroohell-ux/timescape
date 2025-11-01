@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Atšaukti</string>
+    <string name="gui_done_txt">Atlikta</string>
+    <string name="gui_ok_txt">Gerai</string>
+    <string name="gui_continue_txt">Tęsti</string>
+    <string name="gui_post_txt">Skelbti</string>
+    <string name="ts_add_account_txt">Pridėti paskyrą</string>
+    <string name="ts_register_txt">Užregistruokite savo paskyros informaciją</string>
+    <string name="ts_services_divider_txt">Paslaugos</string>
+    <string name="ts_settings_divider_txt">Nustatymai</string>
+    <string name="ts_all_txt">Viskas</string>
+    <string name="ts_schedule_updates_txt">Naujinimo režimas</string>
+    <string name="ts_select_when_to_update_txt">Pasirinkite, ar atnaujinti automatiškai</string>
+    <string name="ts_set_up_services_txt">Nustatyti paslaugas</string>
+    <string name="ts_filter_timescape_content_txt">„Timescape™“ turinys</string>
+    <string name="ts_select_filter_txt">Pasirinkti rodytiną turinį</string>
+    <string name="ts_schedule_updates_popup_txt">Naujinimo režimas</string>
+    <string name="ts_manually_txt">Rankiniu būdu</string>
+    <string name="ts_automatically_txt">Automatinis</string>
+    <string name="ts_options_refresh_txt">Atnaujinti</string>
+    <string name="ts_update_status_txt">Naujinti būseną</string>
+    <string name="ts_update_status_title_txt">Naujinti būseną</string>
+    <string name="ts_options_settings_txt">Nustatymai</string>
+    <string name="ts_empty_tile_txt">Nėra įvykių</string>
+    <string name="ts_no_account_registered_txt">Nėra užregistr. paskyr.</string>
+    <string name="ts_register_account_txt">Jei norite skelbti būsenos naujinimus, užregistruokite paskyrą naudodami socialinio tinklo paslaugą</string>
+    <string name="ts_empty_status_message_error_txt">Nebūtina įvesti teksto</string>
+    <string name="ts_enter_status_txt">Pridėkite būseną</string>
+    <string name="ts_welcome_txt">Sveiki!</string>
+    <string name="ts_tap_tile_to_setup_txt">Norėdami nustatyti „Timescape™“, bakstelėkite šį pasveikinimą</string>
+    <string name="ts_tile_1min_txt">Maždaug prieš minutę</string>
+    <string name="ts_tile_1hr_txt">Maždaug prieš valandą</string>
+    <string name="ts_tile_1yr_txt">Daugiau nei prieš metus</string>
+    <string name="ts_tile_nminutes_ago_txt">%d prieš kelias min.</string>
+    <string name="ts_tile_nhours_ago_txt">%d prieš kelias val.</string>
+    <string name="ts_tile_on_monday_txt">Pirmadienis</string>
+    <string name="ts_tile_on_tuesday_txt">Antradienis</string>
+    <string name="ts_tile_on_wednesday_txt">Trečiadienis</string>
+    <string name="ts_tile_on_thursday_txt">Ketvirtadienis</string>
+    <string name="ts_tile_on_friday_txt">Penktadienis</string>
+    <string name="ts_tile_on_saturday_txt">Šeštadienis</string>
+    <string name="ts_tile_on_sunday_txt">Sekmadienis</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Plėtinio paieška</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Rasti naujų paslaugų „Timescape™“</string>
+</resources>

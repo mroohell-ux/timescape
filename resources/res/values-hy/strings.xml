@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Չեղարկել</string>
+    <string name="gui_done_txt">Ավարտ</string>
+    <string name="gui_ok_txt">Լավ</string>
+    <string name="gui_continue_txt">Շարունակել</string>
+    <string name="gui_post_txt">Ուղարկել</string>
+    <string name="ts_add_account_txt">Հավելել հաշիվ</string>
+    <string name="ts_register_txt">Գրանցեք ձեր հաշվի տվյալները</string>
+    <string name="ts_services_divider_txt">Ծառայություններ</string>
+    <string name="ts_settings_divider_txt">Պարամետրեր</string>
+    <string name="ts_all_txt">Բոլորը</string>
+    <string name="ts_schedule_updates_txt">Արդիացման ռեժիմ</string>
+    <string name="ts_select_when_to_update_txt">Ընտրեք ինքնաշխատ կամ ձեռքով արդիացումը</string>
+    <string name="ts_set_up_services_txt">Կրգվրլ ծռյութ.</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ բովանդակություն</string>
+    <string name="ts_select_filter_txt">Ընտրեք ցուցադրվող բովանդակությունը</string>
+    <string name="ts_schedule_updates_popup_txt">Արդիացման ռեժիմ</string>
+    <string name="ts_manually_txt">Ձեռքով</string>
+    <string name="ts_automatically_txt">Ինքնաբար</string>
+    <string name="ts_options_refresh_txt">Թարմացնել</string>
+    <string name="ts_update_status_txt">Թրմց կրգվճկը</string>
+    <string name="ts_update_status_title_txt">Թարմացնել կարգավիճակը</string>
+    <string name="ts_options_settings_txt">Պարամետրեր</string>
+    <string name="ts_empty_tile_txt">Իրադարձություններ չկան</string>
+    <string name="ts_no_account_registered_txt">Գրնցվծ հշվնր չկն</string>
+    <string name="ts_register_account_txt">Կարգավիճակի արդիացումներ հրապարակելու համար գրանցեք հաշիվ որևէ սոցիալական ցանցում</string>
+    <string name="ts_empty_status_message_error_txt">Անհրաժեշտ է մուտքագրել տեքստ</string>
+    <string name="ts_enter_status_txt">Մուտքագրեք կարգավիճակը</string>
+    <string name="ts_welcome_txt">Բարի գալուստ</string>
+    <string name="ts_tap_tile_to_setup_txt">Թակեք այս սալիկը՝ Timescape™-ը կարգավորելու համար</string>
+    <string name="ts_tile_1min_txt">Մոտ մեկ րոպե առաջ</string>
+    <string name="ts_tile_1hr_txt">Մոտ մեկ ժամ առաջ</string>
+    <string name="ts_tile_1yr_txt">Ավելի քան մեկ տարի առաջ</string>
+    <string name="ts_tile_nminutes_ago_txt">%d րոպե առաջ</string>
+    <string name="ts_tile_nhours_ago_txt">%d ժամ առաջ</string>
+    <string name="ts_tile_on_monday_txt">Երկուշաբթի</string>
+    <string name="ts_tile_on_tuesday_txt">Երեքշաբթի</string>
+    <string name="ts_tile_on_wednesday_txt">Չորեքշաբթի</string>
+    <string name="ts_tile_on_thursday_txt">Հինգշաբթի</string>
+    <string name="ts_tile_on_friday_txt">Ուրբաթ</string>
+    <string name="ts_tile_on_saturday_txt">Շաբաթ</string>
+    <string name="ts_tile_on_sunday_txt">Կիրակի</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Ընդլայնման որոնում</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Գտն նոր ծռյթ Timescape™-ի հմր</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Άκυρο</string>
+    <string name="gui_done_txt">Ολοκλήρ.</string>
+    <string name="gui_ok_txt">ΟΚ</string>
+    <string name="gui_continue_txt">Συνέχεια</string>
+    <string name="gui_post_txt">Δημοσίευση</string>
+    <string name="ts_add_account_txt">Προσθήκη λογαρ.</string>
+    <string name="ts_register_txt">Δηλώστε τα στοιχεία του λογαριασμού σας</string>
+    <string name="ts_services_divider_txt">Υπηρεσίες</string>
+    <string name="ts_settings_divider_txt">Ρυθμίσεις</string>
+    <string name="ts_all_txt">Όλες</string>
+    <string name="ts_schedule_updates_txt">Λειτουργ. ενημερώσεων</string>
+    <string name="ts_select_when_to_update_txt">Επιλέξτε την αυτόματη ή τη μη αυτόματη ενημέρωση</string>
+    <string name="ts_set_up_services_txt">Ρύθμιση υπηρεσιών</string>
+    <string name="ts_filter_timescape_content_txt">Περιεχόμ. Timescape™</string>
+    <string name="ts_select_filter_txt">Επιλέξτε το περιεχόμενο που θα εμφανίζεται</string>
+    <string name="ts_schedule_updates_popup_txt">Λειτουργία ενημερώσεων</string>
+    <string name="ts_manually_txt">Μη αυτόματα</string>
+    <string name="ts_automatically_txt">Αυτόματα</string>
+    <string name="ts_options_refresh_txt">Ανανέωση</string>
+    <string name="ts_update_status_txt">Ενημέρωση κατάστασης</string>
+    <string name="ts_update_status_title_txt">Ενημέρωση κατάστασης</string>
+    <string name="ts_options_settings_txt">Ρυθμίσεις</string>
+    <string name="ts_empty_tile_txt">Δεν υπάρχουν συμβάντα</string>
+    <string name="ts_no_account_registered_txt">Δεν έχει δηλωθεί λογαρ.</string>
+    <string name="ts_register_account_txt">Δηλώστε ένα λογαριασμό σε μια υπηρεσία κοινωνικής δικτύωσης για τη δημοσίευση ενημερώσεων κατάστασης</string>
+    <string name="ts_empty_status_message_error_txt">Πρέπει να εισαγάγετε κείμενο</string>
+    <string name="ts_enter_status_txt">Εισαγωγή κατάστασης</string>
+    <string name="ts_welcome_txt">Καλωσορίσατε</string>
+    <string name="ts_tap_tile_to_setup_txt">Πατήστε αυτό το πλακίδιο για ρύθμιση τουTimescape™</string>
+    <string name="ts_tile_1min_txt">Πριν από ένα λεπτό περίπου</string>
+    <string name="ts_tile_1hr_txt">Πριν από μία ώρα περίπου</string>
+    <string name="ts_tile_1yr_txt">Πάνω από ένα χρόνο πριν</string>
+    <string name="ts_tile_nminutes_ago_txt">Πριν από %d λεπτά</string>
+    <string name="ts_tile_nhours_ago_txt">πριν από %d ώρες</string>
+    <string name="ts_tile_on_monday_txt">Δευτέρα</string>
+    <string name="ts_tile_on_tuesday_txt">Τρίτη</string>
+    <string name="ts_tile_on_wednesday_txt">Τετάρτη</string>
+    <string name="ts_tile_on_thursday_txt">Πέμπτη</string>
+    <string name="ts_tile_on_friday_txt">Παρασκευή</string>
+    <string name="ts_tile_on_saturday_txt">Σάββατο</string>
+    <string name="ts_tile_on_sunday_txt">Κυριακή</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Αναζήτηση επεκτάσεων</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Βρείτε νέες υπηρεσίες για το Timescape™</string>
+</resources>

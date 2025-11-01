@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">취소</string>
+    <string name="gui_done_txt">완료</string>
+    <string name="gui_ok_txt">확인</string>
+    <string name="gui_continue_txt">계속</string>
+    <string name="gui_post_txt">게시</string>
+    <string name="ts_add_account_txt">계정 추가</string>
+    <string name="ts_register_txt">계정 정보 등록</string>
+    <string name="ts_services_divider_txt">서비스</string>
+    <string name="ts_settings_divider_txt">설정</string>
+    <string name="ts_all_txt">모두</string>
+    <string name="ts_schedule_updates_txt">업데이트 모드</string>
+    <string name="ts_select_when_to_update_txt">자동 또는 수동 업데이트 선택</string>
+    <string name="ts_set_up_services_txt">서비스 설정</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ 콘텐츠</string>
+    <string name="ts_select_filter_txt">표시할 콘텐츠 선택</string>
+    <string name="ts_schedule_updates_popup_txt">업데이트 모드</string>
+    <string name="ts_manually_txt">수동</string>
+    <string name="ts_automatically_txt">자동</string>
+    <string name="ts_options_refresh_txt">새로 고침</string>
+    <string name="ts_update_status_txt">상태 업데이트</string>
+    <string name="ts_update_status_title_txt">상태 업데이트</string>
+    <string name="ts_options_settings_txt">설정</string>
+    <string name="ts_empty_tile_txt">이벤트 없음</string>
+    <string name="ts_no_account_registered_txt">등록된 계정 없음</string>
+    <string name="ts_register_account_txt">상태 업데이트를 게시하려면 소셜 네트워크 서비스에 계정을 등록하세요.</string>
+    <string name="ts_empty_status_message_error_txt">텍스트를 입력해야 합니다.</string>
+    <string name="ts_enter_status_txt">상태 입력</string>
+    <string name="ts_welcome_txt">시작</string>
+    <string name="ts_tap_tile_to_setup_txt">이 항목을 눌러 Timescape™ 설정</string>
+    <string name="ts_tile_1min_txt">약 1분 전</string>
+    <string name="ts_tile_1hr_txt">약 1시간 전</string>
+    <string name="ts_tile_1yr_txt">1년 넘음</string>
+    <string name="ts_tile_nminutes_ago_txt">%d분 전</string>
+    <string name="ts_tile_nhours_ago_txt">%d시간 전</string>
+    <string name="ts_tile_on_monday_txt">월요일</string>
+    <string name="ts_tile_on_tuesday_txt">화요일</string>
+    <string name="ts_tile_on_wednesday_txt">수요일</string>
+    <string name="ts_tile_on_thursday_txt">목요일</string>
+    <string name="ts_tile_on_friday_txt">금요일</string>
+    <string name="ts_tile_on_saturday_txt">토요일</string>
+    <string name="ts_tile_on_sunday_txt">일요일</string>
+    <string name="ts_set_up_services_extension_search_title_txt">확장 프로그램 검색</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">새 Timescape™용 서비스 찾기</string>
+</resources>

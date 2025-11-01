@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Annuler</string>
+    <string name="gui_done_txt">Terminé</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Continuer</string>
+    <string name="gui_post_txt">Publier</string>
+    <string name="ts_add_account_txt">Ajouter un compte</string>
+    <string name="ts_register_txt">Enregistrez les informations de votre compte</string>
+    <string name="ts_services_divider_txt">Services</string>
+    <string name="ts_settings_divider_txt">Paramètres</string>
+    <string name="ts_all_txt">Tous</string>
+    <string name="ts_schedule_updates_txt">Program. mises à jour</string>
+    <string name="ts_select_when_to_update_txt">Sélectionnez la mise à jour manuelle ou automatique</string>
+    <string name="ts_set_up_services_txt">Configurer les services</string>
+    <string name="ts_filter_timescape_content_txt">Contenu Timescape™</string>
+    <string name="ts_select_filter_txt">Sélectionner le contenu à afficher</string>
+    <string name="ts_schedule_updates_popup_txt">Mode de mise à jour</string>
+    <string name="ts_manually_txt">Manuel</string>
+    <string name="ts_automatically_txt">Automatique</string>
+    <string name="ts_options_refresh_txt">Actualiser</string>
+    <string name="ts_update_status_txt">Mise à jour de statut</string>
+    <string name="ts_update_status_title_txt">Mise à jour de statut</string>
+    <string name="ts_options_settings_txt">Paramètres</string>
+    <string name="ts_empty_tile_txt">Ajouter un service réseau social</string>
+    <string name="ts_no_account_registered_txt">Aucun compte enregistré</string>
+    <string name="ts_register_account_txt">Enregistrez un compte avec un service de réseau social pour publier des mises à jour de statuts</string>
+    <string name="ts_empty_status_message_error_txt">Vous devez saisir un texte</string>
+    <string name="ts_enter_status_txt">Entrer dans l\'état</string>
+    <string name="ts_welcome_txt">Bienvenue</string>
+    <string name="ts_tap_tile_to_setup_txt">Tapez sur ce pavé pour installer Timescape™</string>
+    <string name="ts_tile_1min_txt">Il y a environ une minute</string>
+    <string name="ts_tile_1hr_txt">Il y a environ une heure</string>
+    <string name="ts_tile_1yr_txt">Il y a plus d\'un an</string>
+    <string name="ts_tile_nminutes_ago_txt">Il y a %d minutes</string>
+    <string name="ts_tile_nhours_ago_txt">Il y a %d heures</string>
+    <string name="ts_tile_on_monday_txt">Lundi</string>
+    <string name="ts_tile_on_tuesday_txt">Mardi</string>
+    <string name="ts_tile_on_wednesday_txt">Mercredi</string>
+    <string name="ts_tile_on_thursday_txt">Jeudi</string>
+    <string name="ts_tile_on_friday_txt">Vendredi</string>
+    <string name="ts_tile_on_saturday_txt">Samedi</string>
+    <string name="ts_tile_on_sunday_txt">Dimanche</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Recherche de plugiciel</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Trouver plus de services Timescape™</string>
+</resources>

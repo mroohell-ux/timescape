@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Huỷ</string>
+    <string name="gui_done_txt">Xong</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Tiếp tục</string>
+    <string name="gui_post_txt">Đăng</string>
+    <string name="ts_add_account_txt">Thêm tài khoản</string>
+    <string name="ts_register_txt">Đăng ký thông tin tài khoản của bạn</string>
+    <string name="ts_services_divider_txt">Dịch vụ</string>
+    <string name="ts_settings_divider_txt">Cài đặt</string>
+    <string name="ts_all_txt">Tất cả</string>
+    <string name="ts_schedule_updates_txt">Chế độ cập nhật</string>
+    <string name="ts_select_when_to_update_txt">Chọn bản cập nhật tự động hoặc thủ công</string>
+    <string name="ts_set_up_services_txt">Thiết lập dịch vụ</string>
+    <string name="ts_filter_timescape_content_txt">Nội dung Timescape™</string>
+    <string name="ts_select_filter_txt">Chọn nội dung hiển thị</string>
+    <string name="ts_schedule_updates_popup_txt">Chế độ cập nhật</string>
+    <string name="ts_manually_txt">Thủ công</string>
+    <string name="ts_automatically_txt">Tự động</string>
+    <string name="ts_options_refresh_txt">Tải lại</string>
+    <string name="ts_update_status_txt">Cập nhật trạng thái</string>
+    <string name="ts_update_status_title_txt">Cập nhật trạng thái</string>
+    <string name="ts_options_settings_txt">Cài đặt</string>
+    <string name="ts_empty_tile_txt">Không có sự kiện</string>
+    <string name="ts_no_account_registered_txt">Không TK nào được đ.ký</string>
+    <string name="ts_register_account_txt">Đăng ký tài khoản với dịch vụ mạng xã hội để đăng cập nhật trạng thái</string>
+    <string name="ts_empty_status_message_error_txt">Bạn phải nhập nội dung</string>
+    <string name="ts_enter_status_txt">Nhập trạng thái</string>
+    <string name="ts_welcome_txt">Chào mừng</string>
+    <string name="ts_tap_tile_to_setup_txt">Nhấn khay để thiết lập Timescape™</string>
+    <string name="ts_tile_1min_txt">Khoảng một phút trước</string>
+    <string name="ts_tile_1hr_txt">Khoảng một giờ trước</string>
+    <string name="ts_tile_1yr_txt">Hơn một năm trước</string>
+    <string name="ts_tile_nminutes_ago_txt">%d phút trước</string>
+    <string name="ts_tile_nhours_ago_txt">%d giờ trước</string>
+    <string name="ts_tile_on_monday_txt">Thứ Hai</string>
+    <string name="ts_tile_on_tuesday_txt">Thứ Ba</string>
+    <string name="ts_tile_on_wednesday_txt">Thứ Tư</string>
+    <string name="ts_tile_on_thursday_txt">Thứ Năm</string>
+    <string name="ts_tile_on_friday_txt">Thứ Sáu</string>
+    <string name="ts_tile_on_saturday_txt">Thứ Bảy</string>
+    <string name="ts_tile_on_sunday_txt">Chủ Nhật</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Tìm kiếm Tiện ích mở rộng </string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Tìm các dịch vụ mới cho Timescape™</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Kanselahin</string>
+    <string name="gui_done_txt">Tapos na</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Magpatuloy</string>
+    <string name="gui_post_txt">I-post</string>
+    <string name="ts_add_account_txt">Mgdgdg ng account</string>
+    <string name="ts_register_txt">Irehistro ang iyong impormasyon ng account</string>
+    <string name="ts_services_divider_txt">Mga Serbisyo</string>
+    <string name="ts_settings_divider_txt">Mga Setting</string>
+    <string name="ts_all_txt">Lahat</string>
+    <string name="ts_schedule_updates_txt">Mode sa pag-update</string>
+    <string name="ts_select_when_to_update_txt">Piliin ang awtomatiko o manu-manong pag-update</string>
+    <string name="ts_set_up_services_txt">I-set up ang serbisyo</string>
+    <string name="ts_filter_timescape_content_txt">Nlalamn ng Timescape™</string>
+    <string name="ts_select_filter_txt">Piliin ang ipapakitang nilalaman</string>
+    <string name="ts_schedule_updates_popup_txt">Piliin ang update mode</string>
+    <string name="ts_manually_txt">Manu-mano</string>
+    <string name="ts_automatically_txt">Awtomatiko</string>
+    <string name="ts_options_refresh_txt">I-refresh</string>
+    <string name="ts_update_status_txt">I-update status</string>
+    <string name="ts_update_status_title_txt">I-update status</string>
+    <string name="ts_options_settings_txt">Mga Setting</string>
+    <string name="ts_empty_tile_txt">Magdagdag ng social netw. service</string>
+    <string name="ts_no_account_registered_txt">Wala rehistrong account</string>
+    <string name="ts_register_account_txt">Mag-register ng account na may serbisyo ng social network upang mag-post ng mga pag-update sa system</string>
+    <string name="ts_empty_status_message_error_txt">Kailangan mong maglagay ng teksto</string>
+    <string name="ts_enter_status_txt">Maglagay ng katayuan</string>
+    <string name="ts_welcome_txt">Maligayang Bati</string>
+    <string name="ts_tap_tile_to_setup_txt">I-tap ang tile na ito upang i-set up ang Timescape™</string>
+    <string name="ts_tile_1min_txt">Mga 1 minuto ang nakaraan</string>
+    <string name="ts_tile_1hr_txt">Mga isang oras ang nakaraan</string>
+    <string name="ts_tile_1yr_txt">Higit sa 1 taon ang nakaraan</string>
+    <string name="ts_tile_nminutes_ago_txt">%d minuto ang nakaraan</string>
+    <string name="ts_tile_nhours_ago_txt">%d oras ang nakaraan</string>
+    <string name="ts_tile_on_monday_txt">Lunes</string>
+    <string name="ts_tile_on_tuesday_txt">Martes</string>
+    <string name="ts_tile_on_wednesday_txt">Miyerkules</string>
+    <string name="ts_tile_on_thursday_txt">Huwebes</string>
+    <string name="ts_tile_on_friday_txt">Biyernes</string>
+    <string name="ts_tile_on_saturday_txt">Sabado</string>
+    <string name="ts_tile_on_sunday_txt">Linggo</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Ekstensyon na Paghanap</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Humanap ng bago Timescape™ serbisyo?</string>
+</resources>

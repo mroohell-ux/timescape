@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">বাতিল</string>
+    <string name="gui_done_txt">সম্. হয়েছে</string>
+    <string name="gui_ok_txt">ঠিক আছে</string>
+    <string name="gui_continue_txt">অবিরত রাখুন</string>
+    <string name="gui_post_txt">পোস্ট করুন</string>
+    <string name="ts_add_account_txt">অ্যাকাউন্ট সংযোজন ক:</string>
+    <string name="ts_register_txt">আপনার অ্যাকাউন্ট তথ্য নিবন্ধিত করুন</string>
+    <string name="ts_services_divider_txt">পরিষেবাসমূহ</string>
+    <string name="ts_settings_divider_txt">সেটিংস</string>
+    <string name="ts_all_txt">সব</string>
+    <string name="ts_schedule_updates_txt">আপডেট মোড</string>
+    <string name="ts_select_when_to_update_txt">সয়ংক্রিয় বা ম্যানুয়াল আপডেট নির্বাচন করুন</string>
+    <string name="ts_set_up_services_txt">পরিষেবাগুলি সেট আপ করুন</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ বিষয়বস্তু</string>
+    <string name="ts_select_filter_txt">কোন বিষয়বস্তু প্রদর্শন করতে হবে তা নির্বাচন করুন</string>
+    <string name="ts_schedule_updates_popup_txt">আপডেট মোড</string>
+    <string name="ts_manually_txt">ম্যানুয়াল</string>
+    <string name="ts_automatically_txt">স্বয়ংক্রিয়</string>
+    <string name="ts_options_refresh_txt">সতেজ করুন</string>
+    <string name="ts_update_status_txt">স্থিতি আপডেট করুন</string>
+    <string name="ts_update_status_title_txt">স্থিতি আপডেট করুন</string>
+    <string name="ts_options_settings_txt">সেটিংস</string>
+    <string name="ts_empty_tile_txt">একটি সামাজিক নেটওয়ার্কিং সংযোজ:</string>
+    <string name="ts_no_account_registered_txt">কোনও অ্যাকাউন্ট নিবন্ধিত নেই</string>
+    <string name="ts_register_account_txt">স্থিতি আপডেটগুলি পোস্ট করতে একটি সোশ্যাল নেটওয়ার্ক সার্ভিসে একটি অ্যাকাউন্ট নিবন্ধিত করুন</string>
+    <string name="ts_empty_status_message_error_txt">আপনাকে পাঠ্য প্রবিষ্ট করাতে হবে</string>
+    <string name="ts_enter_status_txt">স্থিতি প্রবিষ্ট করান</string>
+    <string name="ts_welcome_txt">স্বাগতম</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™ স্থাপন করতে এই টাইলটি আলতো চাপুন</string>
+    <string name="ts_tile_1min_txt">প্রায় এক মিনিট আগে</string>
+    <string name="ts_tile_1hr_txt">প্রায় এক ঘন্টা আগে</string>
+    <string name="ts_tile_1yr_txt">প্রায় এক বছর আগে</string>
+    <string name="ts_tile_nminutes_ago_txt">%d মিনিট আগে</string>
+    <string name="ts_tile_nhours_ago_txt">%d ঘন্টা আগে</string>
+    <string name="ts_tile_on_monday_txt">সোমবার</string>
+    <string name="ts_tile_on_tuesday_txt">মঙ্গলবার</string>
+    <string name="ts_tile_on_wednesday_txt">বুধবার</string>
+    <string name="ts_tile_on_thursday_txt">বৃহস্পতিবার</string>
+    <string name="ts_tile_on_friday_txt">শুক্রবার</string>
+    <string name="ts_tile_on_saturday_txt">শনিবার</string>
+    <string name="ts_tile_on_sunday_txt">রবিবার</string>
+    <string name="ts_set_up_services_extension_search_title_txt">সম্প্রসার সন্ধান</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Timescape™ এর জন্য নতুন পরিষেবাগুলি খুঁজুন</string>
+</resources>

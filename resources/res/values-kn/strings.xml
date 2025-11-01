@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">ರದ್ದುಗೊಳಿಸಿ</string>
+    <string name="gui_done_txt">ಆಯಿತು</string>
+    <string name="gui_ok_txt">ಒಕೆ</string>
+    <string name="gui_continue_txt">ಮುಂದುವರಿಸಿ</string>
+    <string name="gui_post_txt">ಪೋಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="ts_add_account_txt">ಖಾತೆ ಸೇರಿಸು</string>
+    <string name="ts_register_txt">ನಿಮ್ಮ ಖಾತೆ ಮಾಹಿತಿಯನ್ನು ನೋಂದಾಯಿಸಿ</string>
+    <string name="ts_services_divider_txt">ಸೇವೆಗಳು</string>
+    <string name="ts_settings_divider_txt">ಸಂಯೋಜನೆಗಳು</string>
+    <string name="ts_all_txt">ಎಲ್ಲಾ</string>
+    <string name="ts_schedule_updates_txt">ನವೀಕರಣ ಮೋಡ್</string>
+    <string name="ts_select_when_to_update_txt">ಸ್ವಯಂಚಾಲಿತ ಅಥವಾ ಹಸ್ತಚಾಲಿತ ನವೀಕರಣ ಆರಿಸಿ</string>
+    <string name="ts_set_up_services_txt">ಸೆಟಪ್ ಸೇವೆಗಳು</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ ಒಳಾಂಶ</string>
+    <string name="ts_select_filter_txt">ಯಾವ ಒಳಾಂಶ ತೋರಿಸಬೇಕು ಎಂದು ಆರಿಸಿ</string>
+    <string name="ts_schedule_updates_popup_txt">ನವೀಕರಣ ಮೋಡ್</string>
+    <string name="ts_manually_txt">ಹಸ್ತಚಾಲಿತ</string>
+    <string name="ts_automatically_txt">ಸ್ವಯಂಚಾಲಿತ</string>
+    <string name="ts_options_refresh_txt">ರಿಫ್ರೆಶ್</string>
+    <string name="ts_update_status_txt">ನವೀಕರಣ ಸ್ಥಿತಿ</string>
+    <string name="ts_update_status_title_txt">ನವೀಕರಣ ಸ್ಥಿತಿ</string>
+    <string name="ts_options_settings_txt">ಸಂಯೋಜನೆಗಳು</string>
+    <string name="ts_empty_tile_txt">ಈವೆಂಟ್‌ಗಳು ಇಲ್ಲ</string>
+    <string name="ts_no_account_registered_txt">ಯಾವು. ಖಾತೆ ನೋಂದಾಯಿಸಿಲ್ಲ</string>
+    <string name="ts_register_account_txt">ಸ್ಥಿತಿ ನವೀಕರಣಗಳನ್ನು ಪೋಸ್ಟ್ ಮಾಡಲು ಖಾತೆಯೊಂದನ್ನು ಸಾಮಾಜಿಕ ನೆಟ್‌ವರ್ಕ್ ಸೇವೆಯೊಂದಿಗೆ ನೋಂದಾಯಿಸಿ</string>
+    <string name="ts_empty_status_message_error_txt">ನೀವು ಒಂದು ಪಠ್ಯವನ್ನು ನಮೂದಿಸುವ ಅವಶ್ಯಕತೆ ಇದೆ</string>
+    <string name="ts_enter_status_txt">ಸ್ಥಿತಿ ನಮೂದಿಸಿ</string>
+    <string name="ts_welcome_txt">ಸ್ವಾಗತ</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™ ಸೆಟಪ್ ಮಾಡಲು ಈ ಟೈಲ್ ತಟ್ಟಿರಿ</string>
+    <string name="ts_tile_1min_txt">ಸುಮಾರು ಒಂದು ನಿಮಿಷ ಆಯಿತು</string>
+    <string name="ts_tile_1hr_txt">ಸುಮಾರು ಒಂದು ಗಂಟೆ ಆಯಿತು</string>
+    <string name="ts_tile_1yr_txt">ಒಂದು ವರ್ಷಕ್ಕಿಂತ ಮೇಲಾಯಿತು</string>
+    <string name="ts_tile_nminutes_ago_txt">%d ನಿಮಿಷಗಳು ಆಯಿತು</string>
+    <string name="ts_tile_nhours_ago_txt">%d ಗಂಟೆಗಳು ಆಯಿತು</string>
+    <string name="ts_tile_on_monday_txt">ಸೋಮವಾರ</string>
+    <string name="ts_tile_on_tuesday_txt">ಮಂಗಳವಾರ</string>
+    <string name="ts_tile_on_wednesday_txt">ಬುಧವಾರ</string>
+    <string name="ts_tile_on_thursday_txt">ಗುರುವಾರ</string>
+    <string name="ts_tile_on_friday_txt">ಶುಕ್ರವಾರ</string>
+    <string name="ts_tile_on_saturday_txt">ಶನಿವಾರ</string>
+    <string name="ts_tile_on_sunday_txt">ಭಾನುವಾರ</string>
+    <string name="ts_set_up_services_extension_search_title_txt">ವಿಸ್ತರಣೆ ಹುಡುಕಾಟ</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Timescape™ ಗಾಗಿ ಹೊಸ ಸೇವೆಗಳನ್ನು ಹುಡುಕಿ</string>
+</resources>

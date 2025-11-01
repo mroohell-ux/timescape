@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginRight="?android:attr/scrollbarSize"
+    android:minHeight="?android:attr/listPreferredItemHeight">
+    <RelativeLayout
+        android:layout_weight="1"
+        style="@style/SettingsPreference">
+        <TextView
+            android:id="@+id/preference_title"
+            style="@style/MediumTextView"/>
+        <TextView
+            android:id="@+id/preference_summary"
+            android:maxLines="2"
+            android:layout_below="@+id/preference_title"
+            android:layout_alignLeft="@+id/preference_title"
+            style="@style/SmallTextView"/>
+    </RelativeLayout>
+</LinearLayout>

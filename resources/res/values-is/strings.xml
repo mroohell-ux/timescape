@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Hætta við</string>
+    <string name="gui_done_txt">Lokið</string>
+    <string name="gui_ok_txt">Í lagi</string>
+    <string name="gui_continue_txt">Halda áfram</string>
+    <string name="gui_post_txt">Birta</string>
+    <string name="ts_add_account_txt">Bæta við reikningi</string>
+    <string name="ts_register_txt">Skráðu reikningsupplýsingarnar þínar</string>
+    <string name="ts_services_divider_txt">Þjónusta</string>
+    <string name="ts_settings_divider_txt">Stillingar</string>
+    <string name="ts_all_txt">Allt</string>
+    <string name="ts_schedule_updates_txt">Uppfærslustilling</string>
+    <string name="ts_select_when_to_update_txt">Velja sjálfvirka eða handvirka uppfærslu</string>
+    <string name="ts_set_up_services_txt">Setja upp þjónustu</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ efni</string>
+    <string name="ts_select_filter_txt">Velja hvaða efni á að sýna</string>
+    <string name="ts_schedule_updates_popup_txt">Velja uppfærslustillingu</string>
+    <string name="ts_manually_txt">Handvirkt</string>
+    <string name="ts_automatically_txt">Sjálfvirkt</string>
+    <string name="ts_options_refresh_txt">Uppfæra</string>
+    <string name="ts_update_status_txt">Uppfæra stöðu</string>
+    <string name="ts_update_status_title_txt">Uppfæra stöðu</string>
+    <string name="ts_options_settings_txt">Stillingar</string>
+    <string name="ts_empty_tile_txt">Engar færslur</string>
+    <string name="ts_no_account_registered_txt">Enginn reikningur skráður</string>
+    <string name="ts_register_account_txt">Skrá reikning á netsamfélagi til að setja inn stöðuuppfærslur</string>
+    <string name="ts_empty_status_message_error_txt">Þú þarft að slá inn texta</string>
+    <string name="ts_enter_status_txt">Slá inn stöðu</string>
+    <string name="ts_welcome_txt">Velkomin/n</string>
+    <string name="ts_tap_tile_to_setup_txt">Pikkaðu á spjaldið til að setja upp Timescape™</string>
+    <string name="ts_tile_1min_txt">um mínútu síðan</string>
+    <string name="ts_tile_1hr_txt">um klst. síðan</string>
+    <string name="ts_tile_1yr_txt">um ári síðan</string>
+    <string name="ts_tile_nminutes_ago_txt">%d mínútur síðan</string>
+    <string name="ts_tile_nhours_ago_txt">%d klukkustundir síðan</string>
+    <string name="ts_tile_on_monday_txt">Mánudagur</string>
+    <string name="ts_tile_on_tuesday_txt">Þriðjudagur</string>
+    <string name="ts_tile_on_wednesday_txt">Miðvikudagur</string>
+    <string name="ts_tile_on_thursday_txt">Fimmtudagur</string>
+    <string name="ts_tile_on_friday_txt">Föstudagur</string>
+    <string name="ts_tile_on_saturday_txt">Laugardagur</string>
+    <string name="ts_tile_on_sunday_txt">Sunnudagur</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Viðbótaleit</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Finna nýjar þjónustur fyrir Timescape™</string>
+</resources>

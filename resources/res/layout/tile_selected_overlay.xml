@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tile_layout"
+    style="@style/OverlayTileLayer">
+    <ImageView
+        android:id="@+id/infinite_icon"
+        android:src="@drawable/infinity_sign_icon"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"
+        style="@style/TileInfiniteIcon"/>
+</RelativeLayout>

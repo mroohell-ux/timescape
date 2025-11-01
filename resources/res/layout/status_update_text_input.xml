@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <EditText
+        android:gravity="top"
+        android:id="@+id/status_update_text_edit_field"
+        android:hint="@string/ts_enter_status_txt"
+        android:layout_above="@+id/status_update_text_button_layout"
+        android:layout_alignParentTop="true"
+        android:inputType="textMultiLine"
+        style="@style/EditTextView"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/status_update_text_button_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        style="?android:attr/buttonBarStyle">
+        <Button
+            android:id="@+id/status_update_text_cancel_btn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/gui_cancel_txt"
+            android:layout_weight="1"
+            style="?android:attr/buttonBarButtonStyle"/>
+        <Button
+            android:id="@+id/status_update_text_post_btn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/gui_post_txt"
+            android:layout_weight="1"
+            style="?android:attr/buttonBarButtonStyle"/>
+    </LinearLayout>
+</RelativeLayout>

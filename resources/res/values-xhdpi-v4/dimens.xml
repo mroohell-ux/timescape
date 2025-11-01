@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="facets_title_bar_padding_bottom">0px</dimen>
+    <dimen name="facets_default_iconic_item_width">128px</dimen>
+    <dimen name="facets_default_iconic_item_height">128px</dimen>
+    <dimen name="facets_default_iconic_item_padding">30px</dimen>
+    <dimen name="facets_default_iconic_item_margin_left_right">5px</dimen>
+    <dimen name="welcome_x_Left">156px</dimen>
+    <dimen name="welcome_y_Left">140px</dimen>
+    <dimen name="welcome_x_right">600px</dimen>
+    <dimen name="welcome_y_right">520px</dimen>
+</resources>

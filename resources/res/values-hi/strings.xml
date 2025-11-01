@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">रद्द करें</string>
+    <string name="gui_done_txt">पूर्ण</string>
+    <string name="gui_ok_txt">ठीक</string>
+    <string name="gui_continue_txt">जारी रखें</string>
+    <string name="gui_post_txt">पोस्ट करें</string>
+    <string name="ts_add_account_txt">खाता जोड़ें</string>
+    <string name="ts_register_txt">अपनी खाता सूचना पंजीकृत करें</string>
+    <string name="ts_services_divider_txt">सेवाएँ</string>
+    <string name="ts_settings_divider_txt">सेटिंग</string>
+    <string name="ts_all_txt">सभी</string>
+    <string name="ts_schedule_updates_txt">मोड अद्यतन करें</string>
+    <string name="ts_select_when_to_update_txt">स्वचालित या मैनुअल अद्यतन का चयन करें</string>
+    <string name="ts_set_up_services_txt">सेवाएँ सेट अप करें</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ विषय-वस्तु</string>
+    <string name="ts_select_filter_txt">चयन करें कि कौन सी विषय-वस्तु दिखाई जाए</string>
+    <string name="ts_schedule_updates_popup_txt">अद्यतन मोड</string>
+    <string name="ts_manually_txt">मैन्युअल</string>
+    <string name="ts_automatically_txt">स्वचालित</string>
+    <string name="ts_options_refresh_txt">रिफ्रैश करें</string>
+    <string name="ts_update_status_txt">स्थिति अद्यतित करें</string>
+    <string name="ts_update_status_title_txt">स्थिति अद्यतित करें</string>
+    <string name="ts_options_settings_txt">सेटिंग</string>
+    <string name="ts_empty_tile_txt">कोई घटनाएँ नहीं</string>
+    <string name="ts_no_account_registered_txt">कोई खाता पंजीकृत नहीं</string>
+    <string name="ts_register_account_txt">स्थिति अद्यतन पोस्ट करने के लिए किसी सामाजिक नेटवर्क सेवा के साथ कोई खाता पंजीकृत करें</string>
+    <string name="ts_empty_status_message_error_txt">आपको कोई पाठ्य प्रविष्ट करने की आवश्यकता है</string>
+    <string name="ts_enter_status_txt">स्थिति प्रविष्ट करें</string>
+    <string name="ts_welcome_txt">स्वागत है</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™ सेट अप करने के लिए इस टाइल को टैप करें</string>
+    <string name="ts_tile_1min_txt">लगभग एक मिनट पहले</string>
+    <string name="ts_tile_1hr_txt">लगभग एक घंटा पहले</string>
+    <string name="ts_tile_1yr_txt">पिछले एक वर्ष के दौरान</string>
+    <string name="ts_tile_nminutes_ago_txt">%d मिनट पहले</string>
+    <string name="ts_tile_nhours_ago_txt">%d घंटे पहले</string>
+    <string name="ts_tile_on_monday_txt">सोमवार</string>
+    <string name="ts_tile_on_tuesday_txt">मंगलवार</string>
+    <string name="ts_tile_on_wednesday_txt">बुधवार</string>
+    <string name="ts_tile_on_thursday_txt">गुरुवार</string>
+    <string name="ts_tile_on_friday_txt">शुक्रवार</string>
+    <string name="ts_tile_on_saturday_txt">शनिवार</string>
+    <string name="ts_tile_on_sunday_txt">रविवार</string>
+    <string name="ts_set_up_services_extension_search_title_txt">एक्सटेंशन खोज</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Timescape™ के लिए नई सेवाएं ढूंढें</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Batal</string>
+    <string name="gui_done_txt">Rampung</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Terusake</string>
+    <string name="gui_post_txt">Posting</string>
+    <string name="ts_add_account_txt">Tambah akun</string>
+    <string name="ts_register_txt">Dhaptarake informasi akun</string>
+    <string name="ts_services_divider_txt">Layanan</string>
+    <string name="ts_settings_divider_txt">Setelan</string>
+    <string name="ts_all_txt">Kabeh</string>
+    <string name="ts_schedule_updates_txt">Mode nganyari</string>
+    <string name="ts_select_when_to_update_txt">Pilih nganyari otomatis utawa manual</string>
+    <string name="ts_set_up_services_txt">Siyapake layanan</string>
+    <string name="ts_filter_timescape_content_txt">Isi Timescape™</string>
+    <string name="ts_select_filter_txt">Pilih isi apa sing arep dituduhake</string>
+    <string name="ts_schedule_updates_popup_txt">Mode nganyari</string>
+    <string name="ts_manually_txt">Manual</string>
+    <string name="ts_automatically_txt">Otomatis</string>
+    <string name="ts_options_refresh_txt">Refresh</string>
+    <string name="ts_update_status_txt">Anyari status</string>
+    <string name="ts_update_status_title_txt">Anyari status</string>
+    <string name="ts_options_settings_txt">Setelan</string>
+    <string name="ts_empty_tile_txt">Ora ana acara</string>
+    <string name="ts_no_account_registered_txt">Ora ana akun kadhaptar</string>
+    <string name="ts_register_account_txt">Dhaptarake akun menyang layanan jaringan sosiall kanggo ngirim nganyari status</string>
+    <string name="ts_empty_status_message_error_txt">Sampeyan kudu ngetik teks</string>
+    <string name="ts_enter_status_txt">Ketik status</string>
+    <string name="ts_welcome_txt">Sugeng Rawuh</string>
+    <string name="ts_tap_tile_to_setup_txt">Tutul kothak iki kanggo nyiyapake Timescape™</string>
+    <string name="ts_tile_1min_txt">Kira-kira semenit kepungkur</string>
+    <string name="ts_tile_1hr_txt">Kira-kira sejam kepungkur</string>
+    <string name="ts_tile_1yr_txt">Luwih saka setaun kepungkur</string>
+    <string name="ts_tile_nminutes_ago_txt">%d menit kepungkur</string>
+    <string name="ts_tile_nhours_ago_txt">%d jam kepungkur</string>
+    <string name="ts_tile_on_monday_txt">Senen</string>
+    <string name="ts_tile_on_tuesday_txt">Selasa</string>
+    <string name="ts_tile_on_wednesday_txt">Rebo</string>
+    <string name="ts_tile_on_thursday_txt">Kemis</string>
+    <string name="ts_tile_on_friday_txt">Jumuah</string>
+    <string name="ts_tile_on_saturday_txt">Setu</string>
+    <string name="ts_tile_on_sunday_txt">Minggu</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Telusuran tambahan</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Temokake layanan anyar kgo Timescape™</string>
+</resources>

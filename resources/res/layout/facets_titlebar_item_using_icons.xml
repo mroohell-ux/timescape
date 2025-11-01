@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/facets_icon"
+        android:padding="@dimen/facets_default_iconic_item_padding"
+        android:layout_width="@dimen/facets_default_iconic_item_width"
+        android:layout_height="@dimen/facets_default_iconic_item_height"
+        android:layout_marginLeft="@dimen/facets_default_iconic_item_margin_left_right"
+        android:layout_marginRight="@dimen/facets_default_iconic_item_margin_left_right"
+        android:scaleType="centerInside"/>
+</FrameLayout>

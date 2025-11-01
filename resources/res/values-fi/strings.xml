@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Peruuta</string>
+    <string name="gui_done_txt">Valmis</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Jatka</string>
+    <string name="gui_post_txt">Julkaise</string>
+    <string name="ts_add_account_txt">Lisää tili</string>
+    <string name="ts_register_txt">Rekisteröi tilin tiedot</string>
+    <string name="ts_services_divider_txt">Palvelut</string>
+    <string name="ts_settings_divider_txt">Asetukset</string>
+    <string name="ts_all_txt">Kaikki</string>
+    <string name="ts_schedule_updates_txt">Päivitystila</string>
+    <string name="ts_select_when_to_update_txt">Valitse automaattinen tai manuaalinen päivitys</string>
+    <string name="ts_set_up_services_txt">Määritä palvelujen aset.</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™-sisältö</string>
+    <string name="ts_select_filter_txt">Valitse näytettävä sisältö</string>
+    <string name="ts_schedule_updates_popup_txt">Päivitystila</string>
+    <string name="ts_manually_txt">Manuaalinen</string>
+    <string name="ts_automatically_txt">Automaattinen</string>
+    <string name="ts_options_refresh_txt">Päivitä</string>
+    <string name="ts_update_status_txt">Päivitä tila</string>
+    <string name="ts_update_status_title_txt">Päivitä tila</string>
+    <string name="ts_options_settings_txt">Asetukset</string>
+    <string name="ts_empty_tile_txt">Ei tapahtumia</string>
+    <string name="ts_no_account_registered_txt">Ei rekisteröityä tiliä</string>
+    <string name="ts_register_account_txt">Rekisteröi tiliin sosiaalinen verkostopalvelu, jotta voit julkaista tilapäivityksiä</string>
+    <string name="ts_empty_status_message_error_txt">Teksti on kirjoitettava</string>
+    <string name="ts_enter_status_txt">Määritä tila</string>
+    <string name="ts_welcome_txt">Tervetuloa</string>
+    <string name="ts_tap_tile_to_setup_txt">Määritä Timescape™-asetukset napauttamalla tätä ruutua.</string>
+    <string name="ts_tile_1min_txt">Noin minuutti sitten</string>
+    <string name="ts_tile_1hr_txt">Noin tunti sitten</string>
+    <string name="ts_tile_1yr_txt">Yli vuosi sitten</string>
+    <string name="ts_tile_nminutes_ago_txt">%d minuuttia sitten</string>
+    <string name="ts_tile_nhours_ago_txt">%d tuntia sitten</string>
+    <string name="ts_tile_on_monday_txt">Maanantai</string>
+    <string name="ts_tile_on_tuesday_txt">Tiistai</string>
+    <string name="ts_tile_on_wednesday_txt">Keskiviikko</string>
+    <string name="ts_tile_on_thursday_txt">Torstai</string>
+    <string name="ts_tile_on_friday_txt">Perjantai</string>
+    <string name="ts_tile_on_saturday_txt">Lauantai</string>
+    <string name="ts_tile_on_sunday_txt">Sunnuntai</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Laajennushaku</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Etsi uusia Timescape™-palveluita</string>
+</resources>

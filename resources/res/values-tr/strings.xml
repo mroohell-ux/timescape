@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">İptal</string>
+    <string name="gui_done_txt">Bitti</string>
+    <string name="gui_ok_txt">Tamam</string>
+    <string name="gui_continue_txt">Devam</string>
+    <string name="gui_post_txt">Gönder</string>
+    <string name="ts_add_account_txt">Hesap ekle</string>
+    <string name="ts_register_txt">Hesap bilgilerinizi kaydettirin</string>
+    <string name="ts_services_divider_txt">Hizmetler</string>
+    <string name="ts_settings_divider_txt">Ayarlar</string>
+    <string name="ts_all_txt">Tümü</string>
+    <string name="ts_schedule_updates_txt">Güncelleme modu</string>
+    <string name="ts_select_when_to_update_txt">Otomatik veya elle güncellemeyi seçin</string>
+    <string name="ts_set_up_services_txt">Hizmetleri ayarlayın</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ içeriği</string>
+    <string name="ts_select_filter_txt">Gösterilecek içeriği seçin</string>
+    <string name="ts_schedule_updates_popup_txt">Güncelleme modu</string>
+    <string name="ts_manually_txt">Elle</string>
+    <string name="ts_automatically_txt">Otomatik</string>
+    <string name="ts_options_refresh_txt">Yenile</string>
+    <string name="ts_update_status_txt">Durumu güncelleyin</string>
+    <string name="ts_update_status_title_txt">Durumu güncelleyin</string>
+    <string name="ts_options_settings_txt">Ayarlar</string>
+    <string name="ts_empty_tile_txt">Sosyal ağ hizmeti ekle</string>
+    <string name="ts_no_account_registered_txt">Kayıtlı hesap yok</string>
+    <string name="ts_register_account_txt">Durum güncellemelerini göndermek için bir hesabı sosyal ağ hizmetine kaydedin</string>
+    <string name="ts_empty_status_message_error_txt">Metin girmeniz gerekir</string>
+    <string name="ts_enter_status_txt">Durumu girin</string>
+    <string name="ts_welcome_txt">Hoş geldiniz</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™ uygulamasını kurmak için bu bölüme dokunun</string>
+    <string name="ts_tile_1min_txt">Yaklaşık bir dakika önce</string>
+    <string name="ts_tile_1hr_txt">Yaklaşık bir saat önce</string>
+    <string name="ts_tile_1yr_txt">Bir yıldan daha uzun süre önce</string>
+    <string name="ts_tile_nminutes_ago_txt">%d dakika önce</string>
+    <string name="ts_tile_nhours_ago_txt">%d  saat önce</string>
+    <string name="ts_tile_on_monday_txt">Pazartesi</string>
+    <string name="ts_tile_on_tuesday_txt">Salı</string>
+    <string name="ts_tile_on_wednesday_txt">Çarşamba</string>
+    <string name="ts_tile_on_thursday_txt">Perşembe</string>
+    <string name="ts_tile_on_friday_txt">Cuma</string>
+    <string name="ts_tile_on_saturday_txt">Cumartesi</string>
+    <string name="ts_tile_on_sunday_txt">Pazar</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Uzantı Arama</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Timescape™ için yeni servisleri bulun</string>
+</resources>

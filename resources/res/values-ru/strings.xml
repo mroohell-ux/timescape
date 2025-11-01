@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Отмена</string>
+    <string name="gui_done_txt">Готово</string>
+    <string name="gui_ok_txt">ОК</string>
+    <string name="gui_continue_txt">Продолжить</string>
+    <string name="gui_post_txt">Опубликовать</string>
+    <string name="ts_add_account_txt">Доб. учет. запись</string>
+    <string name="ts_register_txt">Регистрация учетных данных</string>
+    <string name="ts_services_divider_txt">Услуги</string>
+    <string name="ts_settings_divider_txt">Параметры</string>
+    <string name="ts_all_txt">Все</string>
+    <string name="ts_schedule_updates_txt">Режим обновления</string>
+    <string name="ts_select_when_to_update_txt">Выбор автоматического или ручного обновления</string>
+    <string name="ts_set_up_services_txt">Настроить услуги</string>
+    <string name="ts_filter_timescape_content_txt">Содерж. Timescape™</string>
+    <string name="ts_select_filter_txt">Выбор содержимого для отображения</string>
+    <string name="ts_schedule_updates_popup_txt">Режим обновления</string>
+    <string name="ts_manually_txt">Вручную</string>
+    <string name="ts_automatically_txt">Автоматически</string>
+    <string name="ts_options_refresh_txt">Обновить</string>
+    <string name="ts_update_status_txt">Обновить статус</string>
+    <string name="ts_update_status_title_txt">Обновить статус</string>
+    <string name="ts_options_settings_txt">Параметры</string>
+    <string name="ts_empty_tile_txt">Нет событий</string>
+    <string name="ts_no_account_registered_txt">Уч. записи отсутствуют</string>
+    <string name="ts_register_account_txt">Зарегистрируйте учетную запись в социальной сети для возможности обновлять статус</string>
+    <string name="ts_empty_status_message_error_txt">Введите текст</string>
+    <string name="ts_enter_status_txt">Укажите статус</string>
+    <string name="ts_welcome_txt">Добро пожаловать</string>
+    <string name="ts_tap_tile_to_setup_txt">Коснитесь этого экранного элемента для настройки Timescape™</string>
+    <string name="ts_tile_1min_txt">Около минуты назад</string>
+    <string name="ts_tile_1hr_txt">Около часа назад</string>
+    <string name="ts_tile_1yr_txt">Более года назад</string>
+    <string name="ts_tile_nminutes_ago_txt">%d мин. назад</string>
+    <string name="ts_tile_nhours_ago_txt">%d час. назад</string>
+    <string name="ts_tile_on_monday_txt">понедельник</string>
+    <string name="ts_tile_on_tuesday_txt">вторник</string>
+    <string name="ts_tile_on_wednesday_txt">среда</string>
+    <string name="ts_tile_on_thursday_txt">четверг</string>
+    <string name="ts_tile_on_friday_txt">пятница</string>
+    <string name="ts_tile_on_saturday_txt">суббота</string>
+    <string name="ts_tile_on_sunday_txt">воскресенье</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Поиск модулей</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Найти новые услуги для Timescape™</string>
+</resources>

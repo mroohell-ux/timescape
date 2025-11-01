@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">ரத்து</string>
+    <string name="gui_done_txt">முடிந்தது</string>
+    <string name="gui_ok_txt">சரி</string>
+    <string name="gui_continue_txt">தொடர</string>
+    <string name="gui_post_txt">இடுகை</string>
+    <string name="ts_add_account_txt">கணக்கைச் சேர்</string>
+    <string name="ts_register_txt">உங்கள் கணக்கு தகவலைப் பதிவுசெய்யவு.</string>
+    <string name="ts_services_divider_txt">சேவைகள்</string>
+    <string name="ts_settings_divider_txt">அமைப்புகள்</string>
+    <string name="ts_all_txt">எல்லாம்</string>
+    <string name="ts_schedule_updates_txt">புதுப்பிப்பு பயன்முறை</string>
+    <string name="ts_select_when_to_update_txt">தானியங்கு அல்லது கைமுறை புதுப்பிப்பைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="ts_set_up_services_txt">சேவைகளை அமை</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ உள்ளடக்கம்</string>
+    <string name="ts_select_filter_txt">காண்பிக்க வேண்டிய உள்ளடக்கத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="ts_schedule_updates_popup_txt">புதுப்பிப்பு பயன்முறை</string>
+    <string name="ts_manually_txt">கைமுறை</string>
+    <string name="ts_automatically_txt">தானியக்கம்</string>
+    <string name="ts_options_refresh_txt">புதுப்பி</string>
+    <string name="ts_update_status_txt">நிலையைப் புதுப்பி</string>
+    <string name="ts_update_status_title_txt">நிலையைப் புதுப்பி</string>
+    <string name="ts_options_settings_txt">அமைப்புகள்</string>
+    <string name="ts_empty_tile_txt">நிகழ்வுகள் இல்லை</string>
+    <string name="ts_no_account_registered_txt">எந்தக் கணக்கும் பதிவு.</string>
+    <string name="ts_register_account_txt">நிலை புதுப்பிப்புகளை இடுகையிட சமூக நெட்வொர்க் சேவையுடன் கணக்கைப் பதிவுசெய்யவும்</string>
+    <string name="ts_empty_status_message_error_txt">உரையை உள்ளிட வேண்டும்</string>
+    <string name="ts_enter_status_txt">நிலையை உள்ளிடவும்</string>
+    <string name="ts_welcome_txt">வரவேற்கிறோம்</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™ -ஐ அமைக்க இந்த அடுக்கை தட்டவும்</string>
+    <string name="ts_tile_1min_txt">ஒரு நிமிடம் முன்பு</string>
+    <string name="ts_tile_1hr_txt">ஒரு மணிநேரம் முன்பு</string>
+    <string name="ts_tile_1yr_txt">ஒரு வருடம் முன்பு</string>
+    <string name="ts_tile_nminutes_ago_txt">%d நிமிடங்கள் முன்பு</string>
+    <string name="ts_tile_nhours_ago_txt">%d மணிநேரங்கள் முன்பு</string>
+    <string name="ts_tile_on_monday_txt">திங்கட்கிழமை</string>
+    <string name="ts_tile_on_tuesday_txt">செவ்வாய்</string>
+    <string name="ts_tile_on_wednesday_txt">புதன்கிழமை</string>
+    <string name="ts_tile_on_thursday_txt">வியாழன்</string>
+    <string name="ts_tile_on_friday_txt">வெள்ளிக்கிழமை</string>
+    <string name="ts_tile_on_saturday_txt">சனிக்கிழமை</string>
+    <string name="ts_tile_on_sunday_txt">ஞாயிறு</string>
+    <string name="ts_set_up_services_extension_search_title_txt">நீட்டிப்பு தேடல்</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Timescape™ -க்கான புதிய சேவை. கண்.</string>
+</resources>

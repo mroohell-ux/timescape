@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Скасувати</string>
+    <string name="gui_done_txt">Готово</string>
+    <string name="gui_ok_txt">ОК</string>
+    <string name="gui_continue_txt">Продовжити</string>
+    <string name="gui_post_txt">Опублікувати</string>
+    <string name="ts_add_account_txt">Дод. облік. запис</string>
+    <string name="ts_register_txt">Зареєструвати інформ. про облік. запис</string>
+    <string name="ts_services_divider_txt">Служби</string>
+    <string name="ts_settings_divider_txt">Установки</string>
+    <string name="ts_all_txt">Усе</string>
+    <string name="ts_schedule_updates_txt">Режим оновлення</string>
+    <string name="ts_select_when_to_update_txt">Виберіть автоматичне або ручне оновлення</string>
+    <string name="ts_set_up_services_txt">Налаштувати служби</string>
+    <string name="ts_filter_timescape_content_txt">Вміст Timescape™</string>
+    <string name="ts_select_filter_txt">Вибрати, який вміст показувати</string>
+    <string name="ts_schedule_updates_popup_txt">Вибрати реж. оновлення</string>
+    <string name="ts_manually_txt">Уручну</string>
+    <string name="ts_automatically_txt">Автоматично</string>
+    <string name="ts_options_refresh_txt">Оновити</string>
+    <string name="ts_update_status_txt">Оновити статус</string>
+    <string name="ts_update_status_title_txt">Оновити статус</string>
+    <string name="ts_options_settings_txt">Установки</string>
+    <string name="ts_empty_tile_txt">Немає подій</string>
+    <string name="ts_no_account_registered_txt">Немає зареєст. обл. зап.</string>
+    <string name="ts_register_account_txt">Зареєструвати обліковий запис у службі соціальної мережі, щоб публікувати оновлення статусу</string>
+    <string name="ts_empty_status_message_error_txt">Потрібно ввести текст</string>
+    <string name="ts_enter_status_txt">Ввести статус</string>
+    <string name="ts_welcome_txt">Вітаємо</string>
+    <string name="ts_tap_tile_to_setup_txt">Торкніться цієї плитки, щоб налаштувати Timescape™</string>
+    <string name="ts_tile_1min_txt">Близько хвилини тому</string>
+    <string name="ts_tile_1hr_txt">Близько години тому</string>
+    <string name="ts_tile_1yr_txt">Понад рік тому</string>
+    <string name="ts_tile_nminutes_ago_txt">%d хв. тому</string>
+    <string name="ts_tile_nhours_ago_txt">%d год. тому</string>
+    <string name="ts_tile_on_monday_txt">Понеділок</string>
+    <string name="ts_tile_on_tuesday_txt">Вівторок</string>
+    <string name="ts_tile_on_wednesday_txt">Середа</string>
+    <string name="ts_tile_on_thursday_txt">Четвер</string>
+    <string name="ts_tile_on_friday_txt">П’ятниця</string>
+    <string name="ts_tile_on_saturday_txt">Субота</string>
+    <string name="ts_tile_on_sunday_txt">Неділя</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Пошук розширень</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Знайти нові послуги для Timescape™</string>
+</resources>

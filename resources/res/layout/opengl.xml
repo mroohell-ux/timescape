@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.sonyericsson.timescape.ui.splineview.SplineView
+        android:id="@+id/glsurfaceview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <ViewStub
+        android:id="@+id/facets_stub"
+        android:layout="@layout/facets"
+        android:inflatedId="@+id/navigation"
+        style="@style/FacetStub"/>
+    <ViewStub
+        android:id="@+id/status_row_stub"
+        android:layout="@layout/status_row"
+        android:inflatedId="@+id/status_layout"
+        style="@style/StatusRow"/>
+    <Button
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/spline_setup_btn"
+        android:visibility="gone"
+        android:layout_width="150dp"
+        android:text="@string/ts_add_account_txt"
+        style="@style/Button.Medium.AddAccount"/>
+    <View
+        android:id="@+id/enforce_redraw"
+        android:layout_width="0px"
+        android:layout_height="0px"/>
+</FrameLayout>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="spline_state_default_orientation_direction">
+        <item>0</item>
+        <item>.7</item>
+        <item>1</item>
+        <item>.1</item>
+        <item>.6</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.4</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.4</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.3</item>
+        <item>1</item>
+    </array>
+    <array name="spline_state_default_orientation_up">
+        <item>.05</item>
+        <item>1</item>
+        <item>0</item>
+        <item>-.05</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.05</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.05</item>
+        <item>1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+    </array>
+    <array name="spline_state_landscape_orientation_direction">
+        <item>.3</item>
+        <item>.7</item>
+        <item>1</item>
+        <item>0.15</item>
+        <item>.6</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.4</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.3</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.7</item>
+        <item>1</item>
+    </array>
+    <array name="spline_state_landscape_orientation_up">
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>-.1</item>
+        <item>1</item>
+        <item>0</item>
+        <item>.05</item>
+        <item>1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+    </array>
+</resources>

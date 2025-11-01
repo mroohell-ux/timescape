@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:semc="http://schemas.android.com/apk/res/com.sonyericsson.timescape.ui" xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.sonyericsson.ui.components.facets.PosMarkers
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/facets_pos_marker_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <com.sonyericsson.ui.components.facets.TitlesGallery
+        android:gravity="fill"
+        android:id="@+id/facets_titles"
+        android:scrollbars="none"
+        android:fadingEdge="none"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/facets_default_iconic_item_height"
+        android:spacing="@dimen/facets_title_bar_items_spacing"
+        android:unselectedAlpha="@integer/facets_title_bar_unselected_alpha"/>
+</merge>

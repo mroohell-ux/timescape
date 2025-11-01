@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TimescapeTheme" parent="@android:style/Theme.DeviceDefault">
+    </style>
+    <style name="SEMCThemeAlertDialog" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="SmallTextView" parent="">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Small</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="MediumTextView" parent="">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Medium</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="FacetNavigationArea" parent="">
+        <item name="android:orientation">0</item>
+    </style>
+    <style name="FacetStub" parent="">
+        <item name="android:layout_gravity">0x50</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="TimescapeThemeNoTitleBar" parent="@android:style/Theme.DeviceDefault">
+    </style>
+    <style name="MediumTextView.SetupTapTile" parent="@style/MediumTextView">
+        <item name="android:gravity">0x1</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginTop">160dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+    </style>
+    <style name="LargeTextView" parent="">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Large</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="LargeTextView.TitleBarTitle" parent="@style/LargeTextView">
+        <item name="android:ellipsize">4</item>
+        <item name="android:fadingEdge">0x1000</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="LargeTextView.WelcomeMsg" parent="@style/LargeTextView">
+        <item name="android:gravity">0x1</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_marginLeft">30dp</item>
+        <item name="android:layout_marginTop">50dp</item>
+        <item name="android:layout_marginRight">30dp</item>
+    </style>
+    <style name="ShadowedTextView" parent="@android:style/Widget.DeviceDefault.TextView">
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1.2</item>
+        <item name="android:shadowDy">1.2</item>
+        <item name="android:shadowRadius">1</item>
+    </style>
+    <style name="ShadowedTextView.TileMessage" parent="@style/ShadowedTextView">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Large</item>
+        <item name="android:paddingTop">0dp</item>
+    </style>
+    <style name="ShadowedTextView.StatusRow" parent="@style/ShadowedTextView">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Small</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="ShadowedTextView.TileEventTitle" parent="@style/ShadowedTextView">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Large</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:lines">1</item>
+    </style>
+    <style name="ShadowedTextView.TileHeader" parent="@style/ShadowedTextView">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Large</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:lines">1</item>
+    </style>
+    <style name="ShadowedTextView.TileDate" parent="@style/ShadowedTextView">
+        <item name="android:textAppearance">@android:style/TextAppearance.DeviceDefault.Medium</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:lines">1</item>
+    </style>
+    <style name="ListViewStyle" parent="@android:style/Widget.DeviceDefault.ListView">
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:cacheColorHint">#00000000</item>
+    </style>
+    <style name="Button" parent="@android:attr/borderlessButtonStyle">
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="Button.Medium" parent="@style/Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    <style name="Button.SetupServiceDone" parent="@style/Button">
+        <item name="android:layout_width">220dp</item>
+        <item name="android:layout_marginTop">6dp</item>
+    </style>
+    <style name="Button.Medium.AddAccount" parent="@style/Button.Medium">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:layout_marginBottom">96dp</item>
+    </style>
+    <style name="EditTextView" parent="@android:style/Widget.DeviceDefault.EditText">
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-1</item>
+        <item name="android:layout_marginLeft">5dp</item>
+        <item name="android:layout_marginTop">7dp</item>
+        <item name="android:layout_marginRight">5dp</item>
+        <item name="android:layout_marginBottom">7dp</item>
+    </style>
+    <style name="SettingsPreference" parent="">
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+        <item name="android:layout_marginLeft">5dp</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:layout_marginRight">5dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+    </style>
+    <style name="SettingsPluginIcon" parent="">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_marginLeft">5dp</item>
+        <item name="android:layout_marginRight">2dp</item>
+        <item name="android:scaleType">3</item>
+    </style>
+    <style name="StatusRowIcon" parent="">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_marginRight">5dp</item>
+        <item name="android:scaleType">7</item>
+    </style>
+    <style name="TileInfiniteIcon" parent="">
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingRight">4dp</item>
+        <item name="android:layout_width">43dp</item>
+        <item name="android:layout_height">43dp</item>
+    </style>
+    <style name="TileIcon" parent="">
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:layout_width">26dp</item>
+        <item name="android:layout_height">26dp</item>
+        <item name="android:shadowRadius">1</item>
+    </style>
+    <style name="TileInfiniteIconSpace" parent="">
+        <item name="android:layout_width">35dp</item>
+        <item name="android:layout_height">35dp</item>
+    </style>
+    <style name="TileLayer" parent="">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-1</item>
+    </style>
+    <style name="OverlayTileLayer" parent="">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">-1</item>
+    </style>
+    <style name="StatusRow" parent="">
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+</resources>

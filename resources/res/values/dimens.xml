@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="facets_content_area_items_spacing">0px</dimen>
+    <dimen name="facets_title_bar_items_spacing">0px</dimen>
+    <dimen name="facets_pos_marker_margin_top_bottom">5px</dimen>
+</resources>

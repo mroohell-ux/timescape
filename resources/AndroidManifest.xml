@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sharedUserId="com.sonymobile.social.apps"
+    android:versionCode="10489857"
+    android:versionName="5.0.A.4.1"
+    package="com.sonyericsson.timescape.ui">
+    <uses-sdk
+        android:minSdkVersion="14"
+        android:targetSdkVersion="16"/>
+    <uses-permission android:name="com.sonyericsson.eventstream.SPLINE_PERMISSION"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <application
+        android:theme="@style/TimescapeThemeNoTitleBar"
+        android:label="@string/timescape_appname_txt"
+        android:icon="@drawable/ts_application_icn"
+        android:name="com.sonyericsson.timescape.ui.TimescapeApplication"
+        android:debuggable="false"
+        android:process="com.sonymobile.social.apps"
+        android:supportsRtl="false">
+        <activity
+            android:name="com.sonyericsson.timescape.ui.SplineActivity"
+            android:launchMode="singleInstance"
+            android:screenOrientation="unspecified"
+            android:configChanges="keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.sonyericsson.timescape.ui.welcome.WelcomeActivity"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="keyboardHidden"/>
+        <activity
+            android:name="com.sonyericsson.timescape.ui.status.StatusUpdateTextActivity"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:screenOrientation="unspecified"
+            android:configChanges="keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/TimescapeTheme"
+            android:label="@string/ts_update_status_title_txt"
+            android:name="com.sonyericsson.timescape.ui.status.StatusUpdateServicesActivity"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="keyboardHidden">
+            <intent-filter>
+                <action android:name="com.sonyericsson.eventstream.STATUS_UPDATE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/TimescapeTheme"
+            android:label="@string/ts_services_divider_txt"
+            android:name="com.sonyericsson.timescape.ui.settings.SetupServicesActivity"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="screenSize|orientation|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="com.sonyericsson.category.SETUP_WIZARD_SETTING"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.sonyericsson.preference.title"
+                android:resource="@string/timescape_appname_txt"/>
+            <meta-data
+                android:name="com.sonyericsson.preference.summary"
+                android:resource="@string/ts_register_txt"/>
+            <meta-data
+                android:name="com.sonyericsson.preference.icon"
+                android:resource="@drawable/ts_application_icn"/>
+        </activity>
+        <activity
+            android:theme="@style/TimescapeTheme"
+            android:label="@string/ts_settings_divider_txt"
+            android:name="com.sonyericsson.timescape.ui.settings.SettingsActivity"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="screenSize|orientation|keyboardHidden"/>
+        <receiver
+            android:name="com.sonyericsson.timescape.ui.settings.MasterResetReceiver"
+            android:permission="android.permission.MASTER_CLEAR">
+            <intent-filter>
+                <action android:name="com.sonyericsson.settings.MASTERRESET"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spline_tile_height_scale_factor">1.0</string>
+    <string name="spline_tile_width">3.5554</string>
+    <string name="spline_tile_height">2.0</string>
+    <string name="spline_tile_edge_thickness">0.05</string>
+    <string name="spline_tile_use_text_translation">false</string>
+    <string name="spline_preview_tile_background_left_uv_pos">0.25</string>
+    <string name="spline_preview_curve_bump_offset_x">0</string>
+    <string name="spline_preview_curve_bump_offset_y">0.2</string>
+    <string name="spline_preview_curve_bump_offset_z">.3</string>
+    <string name="spline_preview_curve_bump_radius">.1</string>
+    <string name="spline_welcome_tile_position_x">0</string>
+    <string name="spline_welcome_tile_position_y">.55</string>
+    <string name="spline_welcome_tile_position_z">-3</string>
+    <string name="spline_snap_offset">.1</string>
+</resources>

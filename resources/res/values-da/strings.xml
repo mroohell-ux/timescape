@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Annuller</string>
+    <string name="gui_done_txt">Udført</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Fortsæt</string>
+    <string name="gui_post_txt">Del</string>
+    <string name="ts_add_account_txt">Tilføj konto</string>
+    <string name="ts_register_txt">Registrér dine kontooplysninger</string>
+    <string name="ts_services_divider_txt">Tjenester</string>
+    <string name="ts_settings_divider_txt">Indstillinger</string>
+    <string name="ts_all_txt">Alle</string>
+    <string name="ts_schedule_updates_txt">Opdateringstilstand</string>
+    <string name="ts_select_when_to_update_txt">Vælg automatisk eller manuel opdatering</string>
+    <string name="ts_set_up_services_txt">Konfigurér tjenester</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™-indhold</string>
+    <string name="ts_select_filter_txt">Vælg, hvilket indhold der skal vises</string>
+    <string name="ts_schedule_updates_popup_txt">Opdateringstilstand</string>
+    <string name="ts_manually_txt">Manuelt</string>
+    <string name="ts_automatically_txt">Automatisk</string>
+    <string name="ts_options_refresh_txt">Opdatér</string>
+    <string name="ts_update_status_txt">Opdatér status</string>
+    <string name="ts_update_status_title_txt">Opdatér status</string>
+    <string name="ts_options_settings_txt">Indstillinger</string>
+    <string name="ts_empty_tile_txt">Ingen begivenheder</string>
+    <string name="ts_no_account_registered_txt">Ingen konto registreret</string>
+    <string name="ts_register_account_txt">Registrér en konto med en social netværkstjeneste for at dele statusopdateringer</string>
+    <string name="ts_empty_status_message_error_txt">Du skal indtaste en tekst</string>
+    <string name="ts_enter_status_txt">Indtast status</string>
+    <string name="ts_welcome_txt">Velkommen</string>
+    <string name="ts_tap_tile_to_setup_txt">Tryk på flisen for at konfigurere Timescape™</string>
+    <string name="ts_tile_1min_txt">Ca. et minut siden</string>
+    <string name="ts_tile_1hr_txt">Ca. en time siden</string>
+    <string name="ts_tile_1yr_txt">Over et år siden</string>
+    <string name="ts_tile_nminutes_ago_txt">%d minutter siden</string>
+    <string name="ts_tile_nhours_ago_txt">%d timer siden</string>
+    <string name="ts_tile_on_monday_txt">Mandag</string>
+    <string name="ts_tile_on_tuesday_txt">Tirsdag</string>
+    <string name="ts_tile_on_wednesday_txt">Onsdag</string>
+    <string name="ts_tile_on_thursday_txt">Torsdag</string>
+    <string name="ts_tile_on_friday_txt">Fredag</string>
+    <string name="ts_tile_on_saturday_txt">Lørdag</string>
+    <string name="ts_tile_on_sunday_txt">Søndag</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Udvidelsessøgning</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Søg efter nye tjenester til Timescape™</string>
+</resources>

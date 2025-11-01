@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Prekliči</string>
+    <string name="gui_done_txt">Dokonč.</string>
+    <string name="gui_ok_txt">V redu</string>
+    <string name="gui_continue_txt">Nadaljuj</string>
+    <string name="gui_post_txt">Objavi</string>
+    <string name="ts_add_account_txt">Dodaj račun</string>
+    <string name="ts_register_txt">Registrirajte podatke o svojem računu</string>
+    <string name="ts_services_divider_txt">Storitve</string>
+    <string name="ts_settings_divider_txt">Nastavitve</string>
+    <string name="ts_all_txt">Vse</string>
+    <string name="ts_schedule_updates_txt">Načrtovan. posodobitev</string>
+    <string name="ts_select_when_to_update_txt">Izberite samodejno ali ročno posodobitev</string>
+    <string name="ts_set_up_services_txt">Nastavite storitve</string>
+    <string name="ts_filter_timescape_content_txt">Vsebina Timescape™</string>
+    <string name="ts_select_filter_txt">Izberite vsebino za prikaz</string>
+    <string name="ts_schedule_updates_popup_txt">Način posodobitev</string>
+    <string name="ts_manually_txt">Ročno</string>
+    <string name="ts_automatically_txt">Samodejno</string>
+    <string name="ts_options_refresh_txt">Osveži</string>
+    <string name="ts_update_status_txt">Posodobi stanje</string>
+    <string name="ts_update_status_title_txt">Posodobi stanje</string>
+    <string name="ts_options_settings_txt">Nastavitve</string>
+    <string name="ts_empty_tile_txt">Dodajte stor. družabnega omrežja</string>
+    <string name="ts_no_account_registered_txt">Ni registriranega računa</string>
+    <string name="ts_register_account_txt">Registrirajte račun s storitvijo družabnega omrežja za objavo posodobitev stanja</string>
+    <string name="ts_empty_status_message_error_txt">Vnesti morate besedilo</string>
+    <string name="ts_enter_status_txt">Vnos stanja</string>
+    <string name="ts_welcome_txt">Dobrodošli</string>
+    <string name="ts_tap_tile_to_setup_txt">Za nastavitev programa Timescape™ tapnite to ploščico</string>
+    <string name="ts_tile_1min_txt">Pred približno eno minuto</string>
+    <string name="ts_tile_1hr_txt">Pred približno eno uro</string>
+    <string name="ts_tile_1yr_txt">Pred več kot letom</string>
+    <string name="ts_tile_nminutes_ago_txt">Pred %d min.</string>
+    <string name="ts_tile_nhours_ago_txt">Pred %d h</string>
+    <string name="ts_tile_on_monday_txt">ponedeljek</string>
+    <string name="ts_tile_on_tuesday_txt">torek</string>
+    <string name="ts_tile_on_wednesday_txt">sreda</string>
+    <string name="ts_tile_on_thursday_txt">četrtek</string>
+    <string name="ts_tile_on_friday_txt">petek</string>
+    <string name="ts_tile_on_saturday_txt">sobota</string>
+    <string name="ts_tile_on_sunday_txt">nedelja</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Iskanje razširitev</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Poišči nove storitve za Timescape™</string>
+</resources>

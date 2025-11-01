@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">لغو</string>
+    <string name="gui_done_txt">انجام شد</string>
+    <string name="gui_ok_txt">تاييد</string>
+    <string name="gui_continue_txt">ادامه</string>
+    <string name="gui_post_txt">انتشار پيام</string>
+    <string name="ts_add_account_txt">افزودن اشتراك</string>
+    <string name="ts_register_txt">اطلاعات اشتراك خود را ثبت كنيد</string>
+    <string name="ts_services_divider_txt">خدمات</string>
+    <string name="ts_settings_divider_txt">تنظيمات</string>
+    <string name="ts_all_txt">همه</string>
+    <string name="ts_schedule_updates_txt">حالت به روزرسانی</string>
+    <string name="ts_select_when_to_update_txt">به روزرسانی خودکار یا دستی را انتخاب کنید</string>
+    <string name="ts_set_up_services_txt">تنظيم خدمات</string>
+    <string name="ts_filter_timescape_content_txt">محتوای ™Timescape</string>
+    <string name="ts_select_filter_txt">محتوا را براي نمايش انتخاب كنيد</string>
+    <string name="ts_schedule_updates_popup_txt">حالت به روز رسانی</string>
+    <string name="ts_manually_txt">دستي</string>
+    <string name="ts_automatically_txt">خودكار</string>
+    <string name="ts_options_refresh_txt">تازه كردن</string>
+    <string name="ts_update_status_txt">وضعیت به روزرسانی</string>
+    <string name="ts_update_status_title_txt">وضعیت به روزرسانی</string>
+    <string name="ts_options_settings_txt">تنظيمات</string>
+    <string name="ts_empty_tile_txt">بدون رویداد</string>
+    <string name="ts_no_account_registered_txt">اشتراكي ثبت نام نشده است</string>
+    <string name="ts_register_account_txt">اشتراكي را در يك سرويس شبكه اجتماعی ثبت نام كرده و به روزرسانی های وضعيت جديد خود را منتشر كنيد</string>
+    <string name="ts_empty_status_message_error_txt">بايد متني را وارد كنيد</string>
+    <string name="ts_enter_status_txt">وضعيت را وارد كنيد</string>
+    <string name="ts_welcome_txt">خوش آمديد</string>
+    <string name="ts_tap_tile_to_setup_txt">براي تنظيم ™Timescape روی سطح کادر ضربه بزنيد</string>
+    <string name="ts_tile_1min_txt">حدود يك دقيقه قبل</string>
+    <string name="ts_tile_1hr_txt">حدود يك ساعت قبل</string>
+    <string name="ts_tile_1yr_txt">بيشتر از يك سال قبل</string>
+    <string name="ts_tile_nminutes_ago_txt">%d دقيقه قبل</string>
+    <string name="ts_tile_nhours_ago_txt">%d ساعت قبل</string>
+    <string name="ts_tile_on_monday_txt">دوشنبه</string>
+    <string name="ts_tile_on_tuesday_txt">سه شنبه</string>
+    <string name="ts_tile_on_wednesday_txt">چهارشنبه</string>
+    <string name="ts_tile_on_thursday_txt">پنجشنبه</string>
+    <string name="ts_tile_on_friday_txt">جمعه</string>
+    <string name="ts_tile_on_saturday_txt">شنبه</string>
+    <string name="ts_tile_on_sunday_txt">يكشنبه</string>
+    <string name="ts_set_up_services_extension_search_title_txt">جستجوی برنامه افزودنی</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">‏پیدا کردن خدمات جدید Timespace™‎</string>
+</resources>

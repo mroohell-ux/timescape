@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FacetNavigationArea" parent="">
+        <item name="android:orientation">1</item>
+    </style>
+    <style name="FacetStub" parent="">
+        <item name="android:layout_gravity">0x5</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-1</item>
+    </style>
+</resources>

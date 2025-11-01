@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="spline_tile_texture_width">768</integer>
+    <integer name="spline_nbr_of_tiles">7</integer>
+    <integer name="spline_overview_curve_id">2</integer>
+    <integer name="spline_preview_curve_id">3</integer>
+    <integer name="tile_message_field_max_lines">10</integer>
+    <integer name="spline_tile_space_between_date_and_text">22</integer>
+    <integer name="icon_handler_resized_bitmap_size">96</integer>
+</resources>

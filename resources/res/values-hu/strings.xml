@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Mégse</string>
+    <string name="gui_done_txt">Kész</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Folytatás</string>
+    <string name="gui_post_txt">Közzétesz</string>
+    <string name="ts_add_account_txt">Fiók felvétele</string>
+    <string name="ts_register_txt">Fiókadatok regisztrálása</string>
+    <string name="ts_services_divider_txt">Szolgáltatások</string>
+    <string name="ts_settings_divider_txt">Beállítások</string>
+    <string name="ts_all_txt">Mind</string>
+    <string name="ts_schedule_updates_txt">Frissítési mód</string>
+    <string name="ts_select_when_to_update_txt">Automatikus vagy kézi frissítés kiválasztása</string>
+    <string name="ts_set_up_services_txt">Szolgáltatások beállítása</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™-tartalom</string>
+    <string name="ts_select_filter_txt">Megjelenítendő tartalom kiválasztása</string>
+    <string name="ts_schedule_updates_popup_txt">Mód frissítése</string>
+    <string name="ts_manually_txt">Kézi</string>
+    <string name="ts_automatically_txt">Automatikus</string>
+    <string name="ts_options_refresh_txt">Frissítés</string>
+    <string name="ts_update_status_txt">Állapot frissítése</string>
+    <string name="ts_update_status_title_txt">Állapot frissítése</string>
+    <string name="ts_options_settings_txt">Beállítások</string>
+    <string name="ts_empty_tile_txt">Nincs esemény</string>
+    <string name="ts_no_account_registered_txt">Nincs regisztrált fiók</string>
+    <string name="ts_register_account_txt">Regisztráljon egy fiókot egy közösségi hálózati szolgáltatással az állapotfrissítések elküldéséhez</string>
+    <string name="ts_empty_status_message_error_txt">Be kell írnia egy szöveget</string>
+    <string name="ts_enter_status_txt">Állapot megadása</string>
+    <string name="ts_welcome_txt">Üdvözöljük!</string>
+    <string name="ts_tap_tile_to_setup_txt">A Timescape™ beállításához koppintson erre a kártyára</string>
+    <string name="ts_tile_1min_txt">Kb. egy perce</string>
+    <string name="ts_tile_1hr_txt">Kb. egy órája</string>
+    <string name="ts_tile_1yr_txt">Több mint egy éve</string>
+    <string name="ts_tile_nminutes_ago_txt">%d perce</string>
+    <string name="ts_tile_nhours_ago_txt">%d órája</string>
+    <string name="ts_tile_on_monday_txt">Hétfő</string>
+    <string name="ts_tile_on_tuesday_txt">Kedd</string>
+    <string name="ts_tile_on_wednesday_txt">Szerda</string>
+    <string name="ts_tile_on_thursday_txt">Csütörtök</string>
+    <string name="ts_tile_on_friday_txt">Péntek</string>
+    <string name="ts_tile_on_saturday_txt">Szombat</string>
+    <string name="ts_tile_on_sunday_txt">Vasárnap</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Bővítménykereső</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Új Timescape™ szolgáltatások keresése</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Zrušiť</string>
+    <string name="gui_done_txt">Hotovo</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Pokračovať</string>
+    <string name="gui_post_txt">Odoslať</string>
+    <string name="ts_add_account_txt">Pridať účet</string>
+    <string name="ts_register_txt">Zaregistrujte svoje informácie o účte</string>
+    <string name="ts_services_divider_txt">Služby</string>
+    <string name="ts_settings_divider_txt">Nastavenia</string>
+    <string name="ts_all_txt">Všetko</string>
+    <string name="ts_schedule_updates_txt">Režim aktualizácií</string>
+    <string name="ts_select_when_to_update_txt">Vyberte automatickú alebo manuálnu aktualizáciu</string>
+    <string name="ts_set_up_services_txt">Nastaviť služby</string>
+    <string name="ts_filter_timescape_content_txt">Obsah apl. Timescape™</string>
+    <string name="ts_select_filter_txt">Vyberte, ktorý obsah sa má zobrazovať</string>
+    <string name="ts_schedule_updates_popup_txt">Režim aktualizácií</string>
+    <string name="ts_manually_txt">Manuálne</string>
+    <string name="ts_automatically_txt">Automatické</string>
+    <string name="ts_options_refresh_txt">Obnoviť</string>
+    <string name="ts_update_status_txt">Aktualizujte stav</string>
+    <string name="ts_update_status_title_txt">Aktualizujte stav</string>
+    <string name="ts_options_settings_txt">Nastavenia</string>
+    <string name="ts_empty_tile_txt">Žiadne udalosti</string>
+    <string name="ts_no_account_registered_txt">Žiadny registrovaný účet</string>
+    <string name="ts_register_account_txt">Ak chcete zverejňovať aktualizácie stavu, zaregistrujte si účet na sociálnej sieti</string>
+    <string name="ts_empty_status_message_error_txt">Je potrebné zadať text</string>
+    <string name="ts_enter_status_txt">Zadajte stav</string>
+    <string name="ts_welcome_txt">Vitajte</string>
+    <string name="ts_tap_tile_to_setup_txt">Na nastavenie aplikácie Timescape™ ťuknite na túto dlaždicu</string>
+    <string name="ts_tile_1min_txt">Pred minútou</string>
+    <string name="ts_tile_1hr_txt">Pred hodinou</string>
+    <string name="ts_tile_1yr_txt">Pred viac ako rokom</string>
+    <string name="ts_tile_nminutes_ago_txt">Pred %d min.</string>
+    <string name="ts_tile_nhours_ago_txt">Pred %d hod.</string>
+    <string name="ts_tile_on_monday_txt">Pondelok</string>
+    <string name="ts_tile_on_tuesday_txt">Utorok</string>
+    <string name="ts_tile_on_wednesday_txt">Streda</string>
+    <string name="ts_tile_on_thursday_txt">Štvrtok</string>
+    <string name="ts_tile_on_friday_txt">Piatok</string>
+    <string name="ts_tile_on_saturday_txt">Sobota</string>
+    <string name="ts_tile_on_sunday_txt">Nedeľa</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Hľadanie rozšírení</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Vyhľadať nové služby pre Timescape™</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Отказ</string>
+    <string name="gui_done_txt">Готово</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Продължи</string>
+    <string name="gui_post_txt">Публикувай</string>
+    <string name="ts_add_account_txt">Добав. на акаунт</string>
+    <string name="ts_register_txt">Регистриране на информацията за акаунта</string>
+    <string name="ts_services_divider_txt">Услуги</string>
+    <string name="ts_settings_divider_txt">Настройки</string>
+    <string name="ts_all_txt">Всички</string>
+    <string name="ts_schedule_updates_txt">Реж. на актуализиране</string>
+    <string name="ts_select_when_to_update_txt">Избор на автоматично или ръчно актуализиране</string>
+    <string name="ts_set_up_services_txt">Настройка на услуги</string>
+    <string name="ts_filter_timescape_content_txt">Съдърж. в Timescape™</string>
+    <string name="ts_select_filter_txt">Избор на съдържание за показване</string>
+    <string name="ts_schedule_updates_popup_txt">Изберете режим актуал.</string>
+    <string name="ts_manually_txt">Ръчно</string>
+    <string name="ts_automatically_txt">Автоматично</string>
+    <string name="ts_options_refresh_txt">Опресняване</string>
+    <string name="ts_update_status_txt">Актуал. състоянието</string>
+    <string name="ts_update_status_title_txt">Актуализирайте състоянието</string>
+    <string name="ts_options_settings_txt">Настройки</string>
+    <string name="ts_empty_tile_txt">Няма събития</string>
+    <string name="ts_no_account_registered_txt">Няма регистрир. акаунт</string>
+    <string name="ts_register_account_txt">Регистрирайте акаунт с услуга за социални мрежи, за да публикувате актуализации на състоянието</string>
+    <string name="ts_empty_status_message_error_txt">Трябва да въведете текст</string>
+    <string name="ts_enter_status_txt">Въведете състояние</string>
+    <string name="ts_welcome_txt">Добре дошли</string>
+    <string name="ts_tap_tile_to_setup_txt">Натиснете тази плочка, за да настроите Timescape™</string>
+    <string name="ts_tile_1min_txt">Преди около една минута</string>
+    <string name="ts_tile_1hr_txt">Преди около един час</string>
+    <string name="ts_tile_1yr_txt">Преди повече от една година</string>
+    <string name="ts_tile_nminutes_ago_txt">Преди %d минути</string>
+    <string name="ts_tile_nhours_ago_txt">Преди %d часа</string>
+    <string name="ts_tile_on_monday_txt">Понеделник</string>
+    <string name="ts_tile_on_tuesday_txt">Вторник</string>
+    <string name="ts_tile_on_wednesday_txt">Сряда</string>
+    <string name="ts_tile_on_thursday_txt">Четвъртък</string>
+    <string name="ts_tile_on_friday_txt">Петък</string>
+    <string name="ts_tile_on_saturday_txt">Събота</string>
+    <string name="ts_tile_on_sunday_txt">Неделя</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Търсене на разширения</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Намерете нови услуги за Timescape™</string>
+</resources>

@@ -1,0 +1,1 @@
+deb-debug-with-debian-for-test-apk -Dinvoked-from=app-off -Dsdk.branch=jb-mr2-rhine -Dgit.tag=5.0.A.4.1 -Dofficial.build=true -Ddeb.targetdir=/home/hudsonslave/root/workspace/Application_official_build/./appoff/timescape-spline/debian-out

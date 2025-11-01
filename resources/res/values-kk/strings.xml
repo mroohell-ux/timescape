@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Бас тарту</string>
+    <string name="gui_done_txt">Дайын</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Жалғастыру</string>
+    <string name="gui_post_txt">Жазба</string>
+    <string name="ts_add_account_txt">Есеп. жазба қосу</string>
+    <string name="ts_register_txt">Есеп. жазба ақпаратын тіркеу</string>
+    <string name="ts_services_divider_txt">Қызметтер</string>
+    <string name="ts_settings_divider_txt">Параметрлер</string>
+    <string name="ts_all_txt">Барлығы</string>
+    <string name="ts_schedule_updates_txt">Жаңарту режимі</string>
+    <string name="ts_select_when_to_update_txt">Автоматты және қолмен жаңартуды таңдау</string>
+    <string name="ts_set_up_services_txt">Қызметтерді орнату</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ мазмұны</string>
+    <string name="ts_select_filter_txt">Көрсетілетін мазмұнды таңдау</string>
+    <string name="ts_schedule_updates_popup_txt">Жаңарту режимі</string>
+    <string name="ts_manually_txt">Қолмен</string>
+    <string name="ts_automatically_txt">Автоматты</string>
+    <string name="ts_options_refresh_txt">Жаңарту</string>
+    <string name="ts_update_status_txt">Күйді жаңарту</string>
+    <string name="ts_update_status_title_txt">Күйді жаңарту</string>
+    <string name="ts_options_settings_txt">Параметрлер</string>
+    <string name="ts_empty_tile_txt">Оқиғалар жоқ</string>
+    <string name="ts_no_account_registered_txt">Есепт. жазба тіркелмеген</string>
+    <string name="ts_register_account_txt">Күй жаңартуларын жіберу үшін әлеуметтік желі қызметінде есептік жазба тіркеңіз</string>
+    <string name="ts_empty_status_message_error_txt">Мәтін енгізу керек</string>
+    <string name="ts_enter_status_txt">Күйді енгізу</string>
+    <string name="ts_welcome_txt">Қош келдіңіз</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™ мүмкіндігін реттеу үшін осы мозаиканы түртіңіз</string>
+    <string name="ts_tile_1min_txt">Шамамен бір минут бұрын</string>
+    <string name="ts_tile_1hr_txt">Шамамен бір сағат бұрын</string>
+    <string name="ts_tile_1yr_txt">Бір жылдан аса бұрын</string>
+    <string name="ts_tile_nminutes_ago_txt">%d минут бұрын</string>
+    <string name="ts_tile_nhours_ago_txt">%d сағат бұрын</string>
+    <string name="ts_tile_on_monday_txt">Дүйсенбі</string>
+    <string name="ts_tile_on_tuesday_txt">Сейсенбі</string>
+    <string name="ts_tile_on_wednesday_txt">Сәрсенбі</string>
+    <string name="ts_tile_on_thursday_txt">Бейсенбі</string>
+    <string name="ts_tile_on_friday_txt">Жұма</string>
+    <string name="ts_tile_on_saturday_txt">Сенбі</string>
+    <string name="ts_tile_on_sunday_txt">Жексенбі</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Қосалқы бағд.-ны іздеу</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Жаңа Timescape™ қызметтерін табу</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Annuleren</string>
+    <string name="gui_done_txt">Gereed</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Doorgaan</string>
+    <string name="gui_post_txt">Posten</string>
+    <string name="ts_add_account_txt">Account toevoegen</string>
+    <string name="ts_register_txt">Uw accountinformatie registreren</string>
+    <string name="ts_services_divider_txt">Services</string>
+    <string name="ts_settings_divider_txt">Instellingen</string>
+    <string name="ts_all_txt">Alle</string>
+    <string name="ts_schedule_updates_txt">Updatemodus</string>
+    <string name="ts_select_when_to_update_txt">Automatische of handmatige update selecteren</string>
+    <string name="ts_set_up_services_txt">Services instellen</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™-inhoud</string>
+    <string name="ts_select_filter_txt">Selecteren welke inhoud u wilt tonen</string>
+    <string name="ts_schedule_updates_popup_txt">Updatemodus</string>
+    <string name="ts_manually_txt">Handmatig</string>
+    <string name="ts_automatically_txt">Automatisch</string>
+    <string name="ts_options_refresh_txt">Vernieuwen</string>
+    <string name="ts_update_status_txt">Status bijwerken</string>
+    <string name="ts_update_status_title_txt">Status bijwerken</string>
+    <string name="ts_options_settings_txt">Instellingen</string>
+    <string name="ts_empty_tile_txt">Geen gebeurtenissen</string>
+    <string name="ts_no_account_registered_txt">Geen account geregistr.</string>
+    <string name="ts_register_account_txt">Registreer een account voor een service voor sociale netwerken om statusupdates te posten</string>
+    <string name="ts_empty_status_message_error_txt">U moet tekst invoeren</string>
+    <string name="ts_enter_status_txt">Status invoeren</string>
+    <string name="ts_welcome_txt">Welkom</string>
+    <string name="ts_tap_tile_to_setup_txt">Tik op deze tegel om Timescape™ in te stellen</string>
+    <string name="ts_tile_1min_txt">Ongeveer een minuut geleden</string>
+    <string name="ts_tile_1hr_txt">Ongeveer een uur geleden</string>
+    <string name="ts_tile_1yr_txt">Meer dan een jaar geleden</string>
+    <string name="ts_tile_nminutes_ago_txt">%d minuten geleden</string>
+    <string name="ts_tile_nhours_ago_txt">%d uur geleden</string>
+    <string name="ts_tile_on_monday_txt">maandag</string>
+    <string name="ts_tile_on_tuesday_txt">dinsdag</string>
+    <string name="ts_tile_on_wednesday_txt">woensdag</string>
+    <string name="ts_tile_on_thursday_txt">donderdag</string>
+    <string name="ts_tile_on_friday_txt">vrijdag</string>
+    <string name="ts_tile_on_saturday_txt">zaterdag</string>
+    <string name="ts_tile_on_sunday_txt">zondag</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Extensies zoeken</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Zoeken naar nieuwe Timescape™-services</string>
+</resources>

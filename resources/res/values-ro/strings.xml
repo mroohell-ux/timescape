@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Revocare</string>
+    <string name="gui_done_txt">Efectuat</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Continuare</string>
+    <string name="gui_post_txt">Postare</string>
+    <string name="ts_add_account_txt">Adăugare cont</string>
+    <string name="ts_register_txt">Înregistraţi informaţiile contului dvs.</string>
+    <string name="ts_services_divider_txt">Servicii</string>
+    <string name="ts_settings_divider_txt">Setări</string>
+    <string name="ts_all_txt">Toate</string>
+    <string name="ts_schedule_updates_txt">Mod actualizare</string>
+    <string name="ts_select_when_to_update_txt">Selectaţi actualizare automată sau manuală</string>
+    <string name="ts_set_up_services_txt">Configuraţi servicii</string>
+    <string name="ts_filter_timescape_content_txt">Conţinut Timescape™</string>
+    <string name="ts_select_filter_txt">Selectaţi conţinutul de afişat</string>
+    <string name="ts_schedule_updates_popup_txt">Mod Actualizare</string>
+    <string name="ts_manually_txt">Manual</string>
+    <string name="ts_automatically_txt">Automat</string>
+    <string name="ts_options_refresh_txt">Reîmprospătare</string>
+    <string name="ts_update_status_txt">Actualizare stare</string>
+    <string name="ts_update_status_title_txt">Actualizare stare</string>
+    <string name="ts_options_settings_txt">Setări</string>
+    <string name="ts_empty_tile_txt">Niciun eveniment</string>
+    <string name="ts_no_account_registered_txt">Niciun cont înregistrat</string>
+    <string name="ts_register_account_txt">Înregistraţi un cont la un serviciu de reţea socială pentru a posta actualizări de stare</string>
+    <string name="ts_empty_status_message_error_txt">Trebuie să introduceţi un text</string>
+    <string name="ts_enter_status_txt">Introduceţi starea</string>
+    <string name="ts_welcome_txt">Bun venit</string>
+    <string name="ts_tap_tile_to_setup_txt">Atingeţi uşor această dală pentru a configura aplicaţia Timescape™</string>
+    <string name="ts_tile_1min_txt">Circa un minut în urmă</string>
+    <string name="ts_tile_1hr_txt">Circa o oră în urmă</string>
+    <string name="ts_tile_1yr_txt">Peste un an în urmă</string>
+    <string name="ts_tile_nminutes_ago_txt">%d minute în urmă</string>
+    <string name="ts_tile_nhours_ago_txt">%d ore în urmă</string>
+    <string name="ts_tile_on_monday_txt">Luni</string>
+    <string name="ts_tile_on_tuesday_txt">Marţi</string>
+    <string name="ts_tile_on_wednesday_txt">Miercuri</string>
+    <string name="ts_tile_on_thursday_txt">Joi</string>
+    <string name="ts_tile_on_friday_txt">Vineri</string>
+    <string name="ts_tile_on_saturday_txt">Sâmbătă</string>
+    <string name="ts_tile_on_sunday_txt">Duminică</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Căutare extensii</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Găsiţi servicii noi pentru Timescape™</string>
+</resources>

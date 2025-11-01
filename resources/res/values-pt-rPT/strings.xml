@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Cancelar</string>
+    <string name="gui_done_txt">Concluído</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Continuar</string>
+    <string name="gui_post_txt">Publicar</string>
+    <string name="ts_add_account_txt">Adicionar conta</string>
+    <string name="ts_register_txt">Registar informações da conta</string>
+    <string name="ts_services_divider_txt">Serviços</string>
+    <string name="ts_settings_divider_txt">Definições</string>
+    <string name="ts_all_txt">Todos</string>
+    <string name="ts_schedule_updates_txt">Modo de atualização</string>
+    <string name="ts_select_when_to_update_txt">Selecionar atualização automática ou manual</string>
+    <string name="ts_set_up_services_txt">Configurar serviços</string>
+    <string name="ts_filter_timescape_content_txt">Conteúdo Timescape™</string>
+    <string name="ts_select_filter_txt">Selecionar conteúdo a mostrar</string>
+    <string name="ts_schedule_updates_popup_txt">Modo de atualização</string>
+    <string name="ts_manually_txt">Manual</string>
+    <string name="ts_automatically_txt">Automático</string>
+    <string name="ts_options_refresh_txt">Atualizar</string>
+    <string name="ts_update_status_txt">Atualizar estado</string>
+    <string name="ts_update_status_title_txt">Atualizar estado</string>
+    <string name="ts_options_settings_txt">Definições</string>
+    <string name="ts_empty_tile_txt">Sem eventos</string>
+    <string name="ts_no_account_registered_txt">Nenhuma conta registada</string>
+    <string name="ts_register_account_txt">Registar uma conta com um serviço de rede social para publicar atualizações de estado</string>
+    <string name="ts_empty_status_message_error_txt">Tem de introduzir um texto</string>
+    <string name="ts_enter_status_txt">Introduzir estado</string>
+    <string name="ts_welcome_txt">Bem-vindo</string>
+    <string name="ts_tap_tile_to_setup_txt">Toque nesta disposição em mosaico para configurar o Timescape™</string>
+    <string name="ts_tile_1min_txt">Há cerca de 1 minuto</string>
+    <string name="ts_tile_1hr_txt">Há cerca de 1 hora</string>
+    <string name="ts_tile_1yr_txt">Há mais de 1 ano</string>
+    <string name="ts_tile_nminutes_ago_txt">Há %d minutos</string>
+    <string name="ts_tile_nhours_ago_txt">Há %d horas</string>
+    <string name="ts_tile_on_monday_txt">Segunda-feira</string>
+    <string name="ts_tile_on_tuesday_txt">Terça-feira</string>
+    <string name="ts_tile_on_wednesday_txt">Quarta-feira</string>
+    <string name="ts_tile_on_thursday_txt">Quinta-feira</string>
+    <string name="ts_tile_on_friday_txt">Sexta-feira</string>
+    <string name="ts_tile_on_saturday_txt">Sábado</string>
+    <string name="ts_tile_on_sunday_txt">Domingo</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Pesquisa de Extensões</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Loc. novos serviços para Timescape™</string>
+</resources>

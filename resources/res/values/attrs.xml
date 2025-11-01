@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="itemHeight" format="dimension">
+    </attr>
+    <attr name="itemWidth" format="dimension">
+    </attr>
+    <attr name="selectionEnlargementFactor" format="integer">
+    </attr>
+    <attr name="posmarker_margin" format="dimension">
+    </attr>
+    <attr name="titlebar_margin" format="dimension">
+    </attr>
+    <attr name="backgroundHorizontal" format="reference">
+    </attr>
+    <attr name="backgroundVertical" format="reference">
+    </attr>
+    <attr name="selectionOverlayVertical" format="reference">
+    </attr>
+    <attr name="selectionOverlayHorizontal" format="reference">
+    </attr>
+    <attr name="posMarkerSelectedHorizontal" format="reference">
+    </attr>
+    <attr name="posMarkerSelectedVertical" format="reference">
+    </attr>
+    <attr name="posMarkerUnselectedHorizontal" format="reference">
+    </attr>
+    <attr name="posMarkerUnselectedVertical" format="reference">
+    </attr>
+    <attr name="posMarkersAlphaWhenIdle" format="integer">
+    </attr>
+    <attr name="spacing" format="dimension">
+    </attr>
+    <attr name="transformationEnabled" format="boolean">
+    </attr>
+    <attr name="showPosMarkers" format="boolean">
+    </attr>
+    <attr name="circular" format="boolean">
+    </attr>
+    <attr name="enableQuickSelectionList" format="boolean">
+    </attr>
+    <attr name="posUpdatesDuringTouchEnabeldInNavigationArea" format="boolean">
+    </attr>
+    <attr name="posUpdatesDuringFlingEnabeldInNavigationArea" format="boolean">
+    </attr>
+    <attr name="scrollingThreshold" format="integer">
+    </attr>
+    <attr name="verticalNavigationAreaInLandscape" format="boolean">
+    </attr>
+    <attr name="mirrorItemsForRtl" format="boolean">
+    </attr>
+    <attr name="animationDuration" format="integer" min="0">
+    </attr>
+    <attr name="unselectedAlpha" format="float">
+    </attr>
+</resources>

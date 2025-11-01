@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Zrušit</string>
+    <string name="gui_done_txt">Hotovo</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Pokračovat</string>
+    <string name="gui_post_txt">Zveřejnit</string>
+    <string name="ts_add_account_txt">Přidat účet</string>
+    <string name="ts_register_txt">Zaregistrovat údaje o účtu</string>
+    <string name="ts_services_divider_txt">Služby</string>
+    <string name="ts_settings_divider_txt">Nastavení</string>
+    <string name="ts_all_txt">Všechny</string>
+    <string name="ts_schedule_updates_txt">Režim aktualizace</string>
+    <string name="ts_select_when_to_update_txt">Vybrat automatickou nebo ruční aktualizaci</string>
+    <string name="ts_set_up_services_txt">Nastavit služby</string>
+    <string name="ts_filter_timescape_content_txt">Obsah Timescape™</string>
+    <string name="ts_select_filter_txt">Vybrat zobrazovaný obsah</string>
+    <string name="ts_schedule_updates_popup_txt">Režim aktualizace</string>
+    <string name="ts_manually_txt">Ručně</string>
+    <string name="ts_automatically_txt">Automaticky</string>
+    <string name="ts_options_refresh_txt">Obnovit</string>
+    <string name="ts_update_status_txt">Aktualizovat stav</string>
+    <string name="ts_update_status_title_txt">Aktualizovat stav</string>
+    <string name="ts_options_settings_txt">Nastavení</string>
+    <string name="ts_empty_tile_txt">Žádné události</string>
+    <string name="ts_no_account_registered_txt">Není registrován účet</string>
+    <string name="ts_register_account_txt">Zaregistrujte si účet v sociální síti, abyste mohli zveřejňovat aktualizace stavu.</string>
+    <string name="ts_empty_status_message_error_txt">Je třeba zadat text.</string>
+    <string name="ts_enter_status_txt">Zadat stav</string>
+    <string name="ts_welcome_txt">Vítejte</string>
+    <string name="ts_tap_tile_to_setup_txt">Ťuknutím sem nastavíte aplikaci Timescape™</string>
+    <string name="ts_tile_1min_txt">Asi před minutou</string>
+    <string name="ts_tile_1hr_txt">Asi před hodinou</string>
+    <string name="ts_tile_1yr_txt">Před rokem a víc</string>
+    <string name="ts_tile_nminutes_ago_txt">Před %d minutami</string>
+    <string name="ts_tile_nhours_ago_txt">Před %d hodinami</string>
+    <string name="ts_tile_on_monday_txt">Pondělí</string>
+    <string name="ts_tile_on_tuesday_txt">Úterý</string>
+    <string name="ts_tile_on_wednesday_txt">Středa</string>
+    <string name="ts_tile_on_thursday_txt">Čtvrtek</string>
+    <string name="ts_tile_on_friday_txt">Pátek</string>
+    <string name="ts_tile_on_saturday_txt">Sobota</string>
+    <string name="ts_tile_on_sunday_txt">Neděle</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Hledání rozšíření</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Najít nové služby pro Timescape™</string>
+</resources>

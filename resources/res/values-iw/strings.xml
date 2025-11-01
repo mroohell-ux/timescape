@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">ביטול</string>
+    <string name="gui_done_txt">בוצע</string>
+    <string name="gui_ok_txt">אישור</string>
+    <string name="gui_continue_txt">המשך</string>
+    <string name="gui_post_txt">פרסם</string>
+    <string name="ts_add_account_txt">הוסף חשבון</string>
+    <string name="ts_register_txt">רשום את פרטי החשבון</string>
+    <string name="ts_services_divider_txt">שירותים</string>
+    <string name="ts_settings_divider_txt">הגדרות</string>
+    <string name="ts_all_txt">הכל</string>
+    <string name="ts_schedule_updates_txt">עדכונים מתוזמנים</string>
+    <string name="ts_select_when_to_update_txt">בחר בעדכון אוטומטי או ידני</string>
+    <string name="ts_set_up_services_txt">הגדר שירותים</string>
+    <string name="ts_filter_timescape_content_txt">תוכן Timescape™‎</string>
+    <string name="ts_select_filter_txt">בחר איזה תוכן להציג</string>
+    <string name="ts_schedule_updates_popup_txt">מצב עדכון</string>
+    <string name="ts_manually_txt">ידני</string>
+    <string name="ts_automatically_txt">אוטומטי</string>
+    <string name="ts_options_refresh_txt">רענן</string>
+    <string name="ts_update_status_txt">עדכון מצב</string>
+    <string name="ts_update_status_title_txt">עדכן מצב</string>
+    <string name="ts_options_settings_txt">הגדרות</string>
+    <string name="ts_empty_tile_txt">אין אירועים</string>
+    <string name="ts_no_account_registered_txt">אין חשבון רשום</string>
+    <string name="ts_register_account_txt">הירשם לחשבון בשירות רשת חברתית כדי לפרסם עדכוני מצב</string>
+    <string name="ts_empty_status_message_error_txt">עליך להזין טקסט</string>
+    <string name="ts_enter_status_txt">הזן מצב</string>
+    <string name="ts_welcome_txt">ברוך הבא</string>
+    <string name="ts_tap_tile_to_setup_txt">‏הקש על משבצת זו כדי להגדיר את Timescape™‎</string>
+    <string name="ts_tile_1min_txt">לפני כדקה</string>
+    <string name="ts_tile_1hr_txt">לפני כשעה</string>
+    <string name="ts_tile_1yr_txt">לפני יותר משנה</string>
+    <string name="ts_tile_nminutes_ago_txt">לפני %d דקות</string>
+    <string name="ts_tile_nhours_ago_txt">לפני %d שעות</string>
+    <string name="ts_tile_on_monday_txt">יום שני</string>
+    <string name="ts_tile_on_tuesday_txt">יום שלישי</string>
+    <string name="ts_tile_on_wednesday_txt">יום רביעי</string>
+    <string name="ts_tile_on_thursday_txt">יום חמישי</string>
+    <string name="ts_tile_on_friday_txt">שישי</string>
+    <string name="ts_tile_on_saturday_txt">יום שבת</string>
+    <string name="ts_tile_on_sunday_txt">יום ראשון</string>
+    <string name="ts_set_up_services_extension_search_title_txt">חיפוש הרחבות</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">חפש שירותים חדשים עבור Timescape™‎</string>
+</resources>

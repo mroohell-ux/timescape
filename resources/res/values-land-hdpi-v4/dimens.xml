@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="welcome_x_Left">230px</dimen>
+    <dimen name="welcome_y_Left">120px</dimen>
+    <dimen name="welcome_x_right">625px</dimen>
+    <dimen name="welcome_y_right">345px</dimen>
+</resources>

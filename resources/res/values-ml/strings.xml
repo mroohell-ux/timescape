@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">റദ്ദാക്കുക</string>
+    <string name="gui_done_txt">കഴിഞ്ഞു</string>
+    <string name="gui_ok_txt">ശരി</string>
+    <string name="gui_continue_txt">തുടരുക</string>
+    <string name="gui_post_txt">പോസ്റ്റുചെയ്യുക</string>
+    <string name="ts_add_account_txt">അക്കൌണ്ട് കൂട്ടി.</string>
+    <string name="ts_register_txt">നിങ്ങളുടെ അക്കൌണ്ട് വിവരങ്ങള്‍ രജ. ചെ.</string>
+    <string name="ts_services_divider_txt">സേവനങ്ങള്‍</string>
+    <string name="ts_settings_divider_txt">ക്രമീകരണങ്ങള്‍</string>
+    <string name="ts_all_txt">എല്ലാം</string>
+    <string name="ts_schedule_updates_txt">അപ്‌ഡേറ്റ് മോഡ്</string>
+    <string name="ts_select_when_to_update_txt">യാന്ത്രികം അല്ലെങ്കില്‍ കരകൃത അപ്‌ഡേറ്റ്</string>
+    <string name="ts_set_up_services_txt">സേവനങ്ങള്‍ ക്രമീകരിക്കുക</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™ ഉള്ളടക്കം</string>
+    <string name="ts_select_filter_txt">എന്തൊക്കെ ഉള്ളടക്കം പ്രദര്‍ശിപ്പിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക</string>
+    <string name="ts_schedule_updates_popup_txt">അപ്‌ഡേറ്റ് മോഡ്</string>
+    <string name="ts_manually_txt">കരകൃതം</string>
+    <string name="ts_automatically_txt">യാന്ത്രികം</string>
+    <string name="ts_options_refresh_txt">പുതുക്കുക</string>
+    <string name="ts_update_status_txt">സ്റ്റാറ്റസ് അപ്‌ഡേറ്റ് ചെയ്യുക</string>
+    <string name="ts_update_status_title_txt">സ്റ്റാറ്റസ് അപ്‌ഡേറ്റ് ചെയ്യുക</string>
+    <string name="ts_options_settings_txt">ക്രമീകരണങ്ങള്‍</string>
+    <string name="ts_empty_tile_txt">സംഭവങ്ങള്‍ ഇല്ല</string>
+    <string name="ts_no_account_registered_txt">അക്കൌണ്. രജിസ്റ്റര്‍ ച.</string>
+    <string name="ts_register_account_txt">സ്റ്റാറ്റസ് അപ്ഡേറ്റുകള്‍ പോസ്റ്റ് ചെയ്യുന്നതിന് ഒരു സോഷ്യല്‍ നെറ്റ്‌വര്‍ക്ക് സേവനം ഉപയോഗിച്ച് ഒരു അക്കൌണ്ട് രജിസ്റ്റര്‍ ചെയ്യുക</string>
+    <string name="ts_empty_status_message_error_txt">നിങ്ങള്‍ ഒരു വാക്യം നല്‍കേണ്ടതുണ്ട്</string>
+    <string name="ts_enter_status_txt">അവസ്ഥ നല്‍കുക</string>
+    <string name="ts_welcome_txt">സ്വാഗതം</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™ ക്രമീകരിക്കുന്നതിന് ഈ ശീര്‍ഷകം ടാപ് ചെയ്യുക</string>
+    <string name="ts_tile_1min_txt">ഏതാണ്ട് ഒരു മിനിറ്റ് മുമ്പ്</string>
+    <string name="ts_tile_1hr_txt">ഏതാണ്ട് ഒരു മണിക്കൂര്‍ മുമ്പ്</string>
+    <string name="ts_tile_1yr_txt">ഒരു വര്‍ഷം മുമ്പ്</string>
+    <string name="ts_tile_nminutes_ago_txt">%d മിനിറ്റ് മുമ്പ്</string>
+    <string name="ts_tile_nhours_ago_txt">%d മണിക്കൂര്‍ മുമ്പ്</string>
+    <string name="ts_tile_on_monday_txt">തിങ്കള്‍</string>
+    <string name="ts_tile_on_tuesday_txt">ചൊവ്വ</string>
+    <string name="ts_tile_on_wednesday_txt">ബുധന്‍</string>
+    <string name="ts_tile_on_thursday_txt">വ്യാഴം</string>
+    <string name="ts_tile_on_friday_txt">വെള്ളി</string>
+    <string name="ts_tile_on_saturday_txt">ശനി</string>
+    <string name="ts_tile_on_sunday_txt">ഞായര്‍</string>
+    <string name="ts_set_up_services_extension_search_title_txt">എക്സ്റ്റന്‍ഷന്‍ തിരയല്‍</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Timescape™-നായി പുതിയ സേവ. കണ.</string>
+</resources>

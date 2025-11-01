@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Batal</string>
+    <string name="gui_done_txt">Selesai</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Lanjutkan</string>
+    <string name="gui_post_txt">Kirim</string>
+    <string name="ts_add_account_txt">Tambah akun</string>
+    <string name="ts_register_txt">Daftarkan informasi akun</string>
+    <string name="ts_services_divider_txt">Layanan</string>
+    <string name="ts_settings_divider_txt">Setelan</string>
+    <string name="ts_all_txt">Semua</string>
+    <string name="ts_schedule_updates_txt">Modus pembaruan</string>
+    <string name="ts_select_when_to_update_txt">Pilih pembaruan otomatis atau manual</string>
+    <string name="ts_set_up_services_txt">Konfigurasi layanan</string>
+    <string name="ts_filter_timescape_content_txt">Konten Timescape™</string>
+    <string name="ts_select_filter_txt">Pilih konten mana yang akan ditampilkan</string>
+    <string name="ts_schedule_updates_popup_txt">Modus perbaruan</string>
+    <string name="ts_manually_txt">Manual</string>
+    <string name="ts_automatically_txt">Otomatis</string>
+    <string name="ts_options_refresh_txt">Segarkan</string>
+    <string name="ts_update_status_txt">Perbarui status</string>
+    <string name="ts_update_status_title_txt">Perbarui status</string>
+    <string name="ts_options_settings_txt">Setelan</string>
+    <string name="ts_empty_tile_txt">Tidak ada peristiwa</string>
+    <string name="ts_no_account_registered_txt">Tdk ada akun yg terdaftar</string>
+    <string name="ts_register_account_txt">Daftarkan akun ke layanan jejaring sosial untuk mengirimkan pembaruan status</string>
+    <string name="ts_empty_status_message_error_txt">Anda harus memasukkan teks</string>
+    <string name="ts_enter_status_txt">Masukkan status</string>
+    <string name="ts_welcome_txt">Selamat datang</string>
+    <string name="ts_tap_tile_to_setup_txt">Ketuk kotak ini untuk mengkonfigurasi Timescape™</string>
+    <string name="ts_tile_1min_txt">Sekitar semenit yang lalu</string>
+    <string name="ts_tile_1hr_txt">Sekitar sejam yang lalu</string>
+    <string name="ts_tile_1yr_txt">Lebih dari setahun lalu</string>
+    <string name="ts_tile_nminutes_ago_txt">%d menit yang lalu</string>
+    <string name="ts_tile_nhours_ago_txt">%d jam yang lalu</string>
+    <string name="ts_tile_on_monday_txt">Senin</string>
+    <string name="ts_tile_on_tuesday_txt">Selasa</string>
+    <string name="ts_tile_on_wednesday_txt">Rabu</string>
+    <string name="ts_tile_on_thursday_txt">Kamis</string>
+    <string name="ts_tile_on_friday_txt">Jumat</string>
+    <string name="ts_tile_on_saturday_txt">Sabtu</string>
+    <string name="ts_tile_on_sunday_txt">Minggu</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Pencarian ekstensi</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Temukan layanan baru untuk Timescape™</string>
+</resources>

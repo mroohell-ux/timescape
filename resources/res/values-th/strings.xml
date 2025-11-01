@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">ยกเลิก</string>
+    <string name="gui_done_txt">เสร็จ</string>
+    <string name="gui_ok_txt">ตกลง</string>
+    <string name="gui_continue_txt">ทำต่อ</string>
+    <string name="gui_post_txt">โพสต์</string>
+    <string name="ts_add_account_txt">เพิ่มบัญชี</string>
+    <string name="ts_register_txt">ลงทะเบียนข้อมูลบัญชีของคุณ</string>
+    <string name="ts_services_divider_txt">บริการ</string>
+    <string name="ts_settings_divider_txt">การตั้งค่า</string>
+    <string name="ts_all_txt">ทั้งหมด</string>
+    <string name="ts_schedule_updates_txt">โหมดการอัปเดต</string>
+    <string name="ts_select_when_to_update_txt">เลือกการอัปเดตด้วยตนเองหรือแบบอัตโนมัติ</string>
+    <string name="ts_set_up_services_txt">ตั้งค่าบริการ</string>
+    <string name="ts_filter_timescape_content_txt">เนื้อหา Timescape™</string>
+    <string name="ts_select_filter_txt">เลือกเนื้อหาที่จะแสดง</string>
+    <string name="ts_schedule_updates_popup_txt">โหมดการอัปเดต</string>
+    <string name="ts_manually_txt">ด้วยตนเอง</string>
+    <string name="ts_automatically_txt">อัตโนมัติ</string>
+    <string name="ts_options_refresh_txt">รีเฟรช</string>
+    <string name="ts_update_status_txt">อัปเดตสถานะ</string>
+    <string name="ts_update_status_title_txt">อัปเดตสถานะ</string>
+    <string name="ts_options_settings_txt">การตั้งค่า</string>
+    <string name="ts_empty_tile_txt">ไม่มีเหตุการณ์</string>
+    <string name="ts_no_account_registered_txt">ไม่ได้ลงทะเบียนบัญชี</string>
+    <string name="ts_register_account_txt">ลงทะเบียนบัญชีด้วยบริการเครือข่ายสังคมเพื่อโพสต์การอัปเดตสถานะ</string>
+    <string name="ts_empty_status_message_error_txt">คุณต้องป้อนข้อความ</string>
+    <string name="ts_enter_status_txt">ป้อนสถานะ</string>
+    <string name="ts_welcome_txt">ยินดีต้อนรับ</string>
+    <string name="ts_tap_tile_to_setup_txt">แตะแผงนี้เพื่อตั้งค่า Timescape™</string>
+    <string name="ts_tile_1min_txt">ประมาณหนึ่งนาทีที่แล้ว</string>
+    <string name="ts_tile_1hr_txt">ประมาณหนึ่งชั่วโมงที่แล้ว</string>
+    <string name="ts_tile_1yr_txt">กว่าหนึ่งปีที่ผ่านมา</string>
+    <string name="ts_tile_nminutes_ago_txt">%d นาทีก่อน</string>
+    <string name="ts_tile_nhours_ago_txt">%d ชม.ก่อน</string>
+    <string name="ts_tile_on_monday_txt">วันจันทร์</string>
+    <string name="ts_tile_on_tuesday_txt">วันอังคาร</string>
+    <string name="ts_tile_on_wednesday_txt">วันพุธ</string>
+    <string name="ts_tile_on_thursday_txt">วันพฤหัสบดี</string>
+    <string name="ts_tile_on_friday_txt">วันศุกร์</string>
+    <string name="ts_tile_on_saturday_txt">วันเสาร์</string>
+    <string name="ts_tile_on_sunday_txt">วันอาทิตย์</string>
+    <string name="ts_set_up_services_extension_search_title_txt">ค้นหาโปรแกรมเสริม</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">ค้นหาบริการใหม่สำหรับ Timescape™</string>
+</resources>

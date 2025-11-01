@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gui_cancel_txt">Tühista</string>
+    <string name="gui_done_txt">Valmis</string>
+    <string name="gui_ok_txt">OK</string>
+    <string name="gui_continue_txt">Jätka</string>
+    <string name="gui_post_txt">Postita</string>
+    <string name="ts_add_account_txt">Lisa konto</string>
+    <string name="ts_register_txt">Registreerige konto andmed</string>
+    <string name="ts_services_divider_txt">Teenused</string>
+    <string name="ts_settings_divider_txt">Seaded</string>
+    <string name="ts_all_txt">Kõik</string>
+    <string name="ts_schedule_updates_txt">Uuendusrežiim</string>
+    <string name="ts_select_when_to_update_txt">Valige automaatne või käsitsi uuendamine</string>
+    <string name="ts_set_up_services_txt">Seadista teenused</string>
+    <string name="ts_filter_timescape_content_txt">Timescape™-i sisu</string>
+    <string name="ts_select_filter_txt">Soovitud sisu kuvamise valimine</string>
+    <string name="ts_schedule_updates_popup_txt">Uuendusrežiim</string>
+    <string name="ts_manually_txt">Juhend</string>
+    <string name="ts_automatically_txt">Automaatne</string>
+    <string name="ts_options_refresh_txt">Värskenda</string>
+    <string name="ts_update_status_txt">Uuenda olek</string>
+    <string name="ts_update_status_title_txt">Uuenda olek</string>
+    <string name="ts_options_settings_txt">Seaded</string>
+    <string name="ts_empty_tile_txt">Sündmusi pole</string>
+    <string name="ts_no_account_registered_txt">Kontosid pole registr-tud</string>
+    <string name="ts_register_account_txt">Oleku-uuenduste postitamiseks registreerige mõne suhtlusvõrgustiku konto</string>
+    <string name="ts_empty_status_message_error_txt">Peate sisestama teksti</string>
+    <string name="ts_enter_status_txt">Oleku sisestamine</string>
+    <string name="ts_welcome_txt">Tere tulemast</string>
+    <string name="ts_tap_tile_to_setup_txt">Timescape™-i seadistamiseks koputage seda paani</string>
+    <string name="ts_tile_1min_txt">umbes minut tagasi</string>
+    <string name="ts_tile_1hr_txt">Umbes tund tagasi</string>
+    <string name="ts_tile_1yr_txt">Üle aasta tagasi</string>
+    <string name="ts_tile_nminutes_ago_txt">%d minutit tagasi</string>
+    <string name="ts_tile_nhours_ago_txt">%d tundi tagasi</string>
+    <string name="ts_tile_on_monday_txt">esmaspäev</string>
+    <string name="ts_tile_on_tuesday_txt">teisipäev</string>
+    <string name="ts_tile_on_wednesday_txt">kolmapäev</string>
+    <string name="ts_tile_on_thursday_txt">neljapäev</string>
+    <string name="ts_tile_on_friday_txt">Reede</string>
+    <string name="ts_tile_on_saturday_txt">laupäev</string>
+    <string name="ts_tile_on_sunday_txt">pühapäev</string>
+    <string name="ts_set_up_services_extension_search_title_txt">Laienduseotsing</string>
+    <string name="ts_set_up_services_extension_search_summary_txt">Otsi Timescape™-i jaoks uusi teenuseid</string>
+</resources>
